@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-12T11:24:47.653620+00:00",
+  "updated_at": "2026-12-13T09:19:01.544280+00:00",
   "item_count": 150,
   "errors": [
+    {
+      "source": "tax_reform",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "corporate_tax",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "gift_tax",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "fair_trade",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "accounting",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "csr",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "disaster_kr",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "disaster_global",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "kbs_donghaeng",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
     {
       "source": "NGO 공식 대한적십자사",
       "error": "HTTP Error 404: Not Found"
@@ -11,8 +47,28 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "source": "국내 공식 소방청",
-      "error": "HTTP Error 404: Not Found"
+      "source": "NGO Google 뉴스 월드비전",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "NGO Google 뉴스 굿네이버스",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "NGO Google 뉴스 유니세프한국위원회",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "NGO Google 뉴스 대한적십자사",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "NGO Google 뉴스 세이브더칠드런",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "NGO Google 뉴스 초록우산",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "source": "ReliefWeb",
@@ -69,7 +125,7 @@
       "summary": "공익법인의 설립·운영과 감독에 관한 기본 사항을 정한 현행 법률입니다.",
       "source": "국가법령정보센터",
       "url": "https://www.law.go.kr/법령/공익법인의설립ㆍ운영에관한법률",
-      "published_at": "2026-12-12T11:24:02.552958+00:00",
+      "published_at": "2026-12-13T09:14:51.333137+00:00",
       "keywords": [
         "공익법인",
         "법인세법",
@@ -87,7 +143,7 @@
       "final_source": "국가법령정보센터",
       "verification_url": "https://www.law.go.kr/법령/공익법인의설립ㆍ운영에관한법률",
       "official_baseline": true,
-      "verified_at": "2026-12-12T11:24:02.552958+00:00",
+      "verified_at": "2026-12-13T09:14:51.333137+00:00",
       "ai_input_hash": "2549a93e46f637fa"
     },
     {
@@ -160,8 +216,7 @@
       "confidence": "원문 확인 필요",
       "source_type": "뉴스·기관자료",
       "final_source": "원문 제공기관",
-      "verification_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBqZVdQbkpYaWR0RVlCSTNrQ2s3UmFVNHJNRHZXTGZFVHRqQW5kZEVBZ0R4TC14aG5sZnRma2NZc0FNOTJZWi1wQjlPZXlfUC1rSm1VaVdocGhsVmk2WkFTV3VDMTAyV1JTSWlj?oc=5",
-      "duplicate_count": 3
+      "verification_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBqZVdQbkpYaWR0RVlCSTNrQ2s3UmFVNHJNRHZXTGZFVHRqQW5kZEVBZ0R4TC14aG5sZnRma2NZc0FNOTJZWi1wQjlPZXlfUC1rSm1VaVdocGhsVmk2WkFTV3VDMTAyV1JTSWlj?oc=5"
     },
     {
       "id": "74f405fe02bfaa6e36",
@@ -209,8 +264,7 @@
       "confidence": "원문 확인 필요",
       "source_type": "뉴스·기관자료",
       "final_source": "원문 제공기관",
-      "verification_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE95QW0zajRSVHRWdjl0VjBKMTNwRDlXMTdhdW0xVmE2WXFxaEtXTE9SdzJ2MWx3b2lfdE9EcWNSbkdScklLYlRaVThCTFp5SGNrR3FvSGJJOElHNG8yQWFoSnBpb0V3VzZZNE9aUnZWS0VLV3R4cU1BV1AxTdIBgAFBVV95cUxOdjlQaE04MXF6My1jUEw4bUk5NkRxbFI2VDNNZWJUSjVITnBBTVdDdDlVTnFwNVJWTy1WVmFjRzB5cmJseHZ6OGlBQ3d3dmlmb2JabHpNWXNHQjA1UnRpWmpsWUtXb0FnaUFXdHZ2MjhMWVI2OEx4N0IxZGplUlZoSw?oc=5",
-      "duplicate_count": 1
+      "verification_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE95QW0zajRSVHRWdjl0VjBKMTNwRDlXMTdhdW0xVmE2WXFxaEtXTE9SdzJ2MWx3b2lfdE9EcWNSbkdScklLYlRaVThCTFp5SGNrR3FvSGJJOElHNG8yQWFoSnBpb0V3VzZZNE9aUnZWS0VLV3R4cU1BV1AxTdIBgAFBVV95cUxOdjlQaE04MXF6My1jUEw4bUk5NkRxbFI2VDNNZWJUSjVITnBBTVdDdDlVTnFwNVJWTy1WVmFjRzB5cmJseHZ6OGlBQ3d3dmlmb2JabHpNWXNHQjA1UnRpWmpsWUtXb0FnaUFXdHZ2MjhMWVI2OEx4N0IxZGplUlZoSw?oc=5"
     },
     {
       "id": "d62e18eb784ef1e1fe",
@@ -282,8 +336,7 @@
       "confidence": "원문 확인 필요",
       "source_type": "뉴스·기관자료",
       "final_source": "원문 제공기관",
-      "verification_url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNWC1CMC1nN0tWX0pkMXRONXpCZ3NSWlllMm1CRVRRNnZVMlNEZ05EVHdBMjRxTTEwV0ZLQnBwNGo3TkI4NTlMMVFwRmlYeUhhOU5QNXFZaHNKaVRhX1AzQWtqQUFpT3NzSUxJV3BYc3lmNDdIYkp2TzVHWGduMFBhc2V6YklRcDVMRUZISHRMT3ZqdTh0Y0NBdno5SkNOM1ptUzY2R3NkNXZ6RHZoRXUzaWZWbWxoT3JFQlJ1ZVA4eG16ajJqd3hnNDVCcDdORW05WEdySk50dmdSN0VWZThlNnpJOGJyZFNlWU5IaEd4T2JUT29kXzdzLUF5eDdQZDNiMlVaTUdxNXVVaXA0VTh0TXBvTUoyQkZa?oc=5",
-      "duplicate_count": 1
+      "verification_url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNWC1CMC1nN0tWX0pkMXRONXpCZ3NSWlllMm1CRVRRNnZVMlNEZ05EVHdBMjRxTTEwV0ZLQnBwNGo3TkI4NTlMMVFwRmlYeUhhOU5QNXFZaHNKaVRhX1AzQWtqQUFpT3NzSUxJV3BYc3lmNDdIYkp2TzVHWGduMFBhc2V6YklRcDVMRUZISHRMT3ZqdTh0Y0NBdno5SkNOM1ptUzY2R3NkNXZ6RHZoRXUzaWZWbWxoT3JFQlJ1ZVA4eG16ajJqd3hnNDVCcDdORW05WEdySk50dmdSN0VWZThlNnpJOGJyZFNlWU5IaEd4T2JUT29kXzdzLUF5eDdQZDNiMlVaTUdxNXVVaXA0VTh0TXBvTUoyQkZa?oc=5"
     },
     {
       "id": "7ea4cf01914403412c",
@@ -937,30 +990,6 @@
       "verification_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE10N1NkUVR4aWQ4dFM4Y1pOQk9YU1Y5M2dIOFNSdE4tbUJ6WVlZR2YwcnBxRnEwOEZjd3BNZWhfUndtME01WFk5QU9HeGJ0VmVQb1FoQWp6THZ5b3d6MUVaZzVTcw?oc=5"
     },
     {
-      "id": "6bef5b95292388aa53",
-      "category": "ngo",
-      "subcategory": "ngo",
-      "subcategory_label": "NGO 모금·사업",
-      "title": "네팔 대홍수 긴급구호｜세이브더칠드런 해피빈 익명 기부 방법 - 블로그",
-      "summary": "네팔 대홍수 긴급구호｜세이브더칠드런 해피빈 익명 기부 방법 블로그",
-      "source": "블로그",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NaG1mNlNXdnp2Q3lKZ0ZheW16SDZmOUV3NmtXRUlXTTlkcnJJUkFhR0ZORUhXQ3JXU3hJUUtqaVN2WC0wT2JuWFRnZER4aDdSVnpySFNvSjNtQXc?oc=5",
-      "published_at": "2026-09-01T07:00:00+00:00",
-      "keywords": [
-        "기부",
-        "구호",
-        "긴급구호"
-      ],
-      "priority": 5,
-      "ai_analyzed": false,
-      "insight": "",
-      "trend_tags": [],
-      "confidence": "원문 확인 필요",
-      "source_type": "뉴스·기관자료",
-      "final_source": "원문 제공기관",
-      "verification_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NaG1mNlNXdnp2Q3lKZ0ZheW16SDZmOUV3NmtXRUlXTTlkcnJJUkFhR0ZORUhXQ3JXU3hJUUtqaVN2WC0wT2JuWFRnZER4aDdSVnpySFNvSjNtQXc?oc=5"
-    },
-    {
       "id": "997366efcb6db5a07d",
       "category": "law",
       "subcategory": "tax_reform",
@@ -969,7 +998,7 @@
       "summary": "기획재정부가 발표하는 세제개편안과 세법개정안의 최신 원문을 확인합니다.",
       "source": "기획재정부",
       "url": "https://www.moef.go.kr/",
-      "published_at": "2026-12-12T11:24:02.552958+00:00",
+      "published_at": "2026-12-13T09:14:51.333137+00:00",
       "keywords": [
         "공익법인",
         "세법개정",
@@ -989,7 +1018,7 @@
       "final_source": "기획재정부",
       "verification_url": "https://www.moef.go.kr/",
       "official_baseline": true,
-      "verified_at": "2026-12-12T11:24:02.552958+00:00",
+      "verified_at": "2026-12-13T09:14:51.333137+00:00",
       "ai_input_hash": "8910a8e560985b68"
     },
     {
@@ -1001,7 +1030,7 @@
       "summary": "공익법인의 법인세·기부금 과세와 관련된 현행 법률입니다.",
       "source": "국가법령정보센터",
       "url": "https://www.law.go.kr/법령/법인세법",
-      "published_at": "2026-12-12T11:24:02.552958+00:00",
+      "published_at": "2026-12-13T09:14:51.333137+00:00",
       "keywords": [
         "공익법인",
         "법인세법",
@@ -1019,7 +1048,7 @@
       "final_source": "국가법령정보센터",
       "verification_url": "https://www.law.go.kr/법령/법인세법",
       "official_baseline": true,
-      "verified_at": "2026-12-12T11:24:02.552958+00:00",
+      "verified_at": "2026-12-13T09:14:51.333137+00:00",
       "ai_input_hash": "8724a825a0fd0e76"
     },
     {
@@ -1031,7 +1060,7 @@
       "summary": "공익법인의 법인세·기부금 과세와 관련된 현행 시행령입니다.",
       "source": "국가법령정보센터",
       "url": "https://www.law.go.kr/법령/법인세법시행령",
-      "published_at": "2026-12-12T11:24:02.552958+00:00",
+      "published_at": "2026-12-13T09:14:51.333137+00:00",
       "keywords": [
         "공익법인",
         "법인세법",
@@ -1049,7 +1078,7 @@
       "final_source": "국가법령정보센터",
       "verification_url": "https://www.law.go.kr/법령/법인세법시행령",
       "official_baseline": true,
-      "verified_at": "2026-12-12T11:24:02.552958+00:00",
+      "verified_at": "2026-12-13T09:14:51.333137+00:00",
       "ai_input_hash": "1359bf2cd7a33bc7"
     },
     {
@@ -1061,7 +1090,7 @@
       "summary": "공익법인의 설립·운영과 감독에 필요한 세부 사항을 정한 현행 시행령입니다.",
       "source": "국가법령정보센터",
       "url": "https://www.law.go.kr/법령/공익법인의설립ㆍ운영에관한법률시행령",
-      "published_at": "2026-12-12T11:24:02.552958+00:00",
+      "published_at": "2026-12-13T09:14:51.333137+00:00",
       "keywords": [
         "공익법인",
         "법인세법",
@@ -1079,7 +1108,7 @@
       "final_source": "국가법령정보센터",
       "verification_url": "https://www.law.go.kr/법령/공익법인의설립ㆍ운영에관한법률시행령",
       "official_baseline": true,
-      "verified_at": "2026-12-12T11:24:02.552958+00:00",
+      "verified_at": "2026-12-13T09:14:51.333137+00:00",
       "ai_input_hash": "a193a9d179f2b312"
     },
     {
@@ -1091,7 +1120,7 @@
       "summary": "공익법인의 출연재산과 사후관리 의무에 관한 현행 법률입니다.",
       "source": "국가법령정보센터",
       "url": "https://www.law.go.kr/법령/상속세및증여세법",
-      "published_at": "2026-12-12T11:24:02.552958+00:00",
+      "published_at": "2026-12-13T09:14:51.333137+00:00",
       "keywords": [
         "공익법인",
         "증여세",
@@ -1110,7 +1139,7 @@
       "final_source": "국가법령정보센터",
       "verification_url": "https://www.law.go.kr/법령/상속세및증여세법",
       "official_baseline": true,
-      "verified_at": "2026-12-12T11:24:02.552958+00:00",
+      "verified_at": "2026-12-13T09:14:51.333137+00:00",
       "ai_input_hash": "a8741be173e4282c"
     },
     {
@@ -1122,7 +1151,7 @@
       "summary": "공익법인의 출연재산과 사후관리 세부기준에 관한 현행 시행령입니다.",
       "source": "국가법령정보센터",
       "url": "https://www.law.go.kr/법령/상속세및증여세법시행령",
-      "published_at": "2026-12-12T11:24:02.552958+00:00",
+      "published_at": "2026-12-13T09:14:51.333137+00:00",
       "keywords": [
         "공익법인",
         "증여세",
@@ -1141,7 +1170,7 @@
       "final_source": "국가법령정보센터",
       "verification_url": "https://www.law.go.kr/법령/상속세및증여세법시행령",
       "official_baseline": true,
-      "verified_at": "2026-12-12T11:24:02.552958+00:00",
+      "verified_at": "2026-12-13T09:14:51.333137+00:00",
       "ai_input_hash": "2d55870f9d464f56"
     },
     {
@@ -1153,7 +1182,7 @@
       "summary": "대기업집단 소속 공익법인의 의결권 제한 등 관련 규정을 확인합니다.",
       "source": "국가법령정보센터",
       "url": "https://www.law.go.kr/법령/독점규제및공정거래에관한법률",
-      "published_at": "2026-12-12T11:24:02.552958+00:00",
+      "published_at": "2026-12-13T09:14:51.333137+00:00",
       "keywords": [
         "공익법인",
         "공정거래",
@@ -1172,7 +1201,7 @@
       "final_source": "국가법령정보센터",
       "verification_url": "https://www.law.go.kr/법령/독점규제및공정거래에관한법률",
       "official_baseline": true,
-      "verified_at": "2026-12-12T11:24:02.552958+00:00",
+      "verified_at": "2026-12-13T09:14:51.333137+00:00",
       "ai_input_hash": "988afc5e86b5d38f"
     },
     {
@@ -1184,7 +1213,7 @@
       "summary": "공익법인 회계처리와 재무제표 작성에 적용되는 현행 회계기준입니다.",
       "source": "국가법령정보센터",
       "url": "https://www.law.go.kr/행정규칙/공익법인회계기준",
-      "published_at": "2026-12-12T11:24:02.552958+00:00",
+      "published_at": "2026-12-13T09:14:51.333137+00:00",
       "keywords": [
         "공익법인",
         "회계기준",
@@ -1203,7 +1232,7 @@
       "final_source": "국가법령정보센터",
       "verification_url": "https://www.law.go.kr/행정규칙/공익법인회계기준",
       "official_baseline": true,
-      "verified_at": "2026-12-12T11:24:02.552958+00:00",
+      "verified_at": "2026-12-13T09:14:51.333137+00:00",
       "ai_input_hash": "040e17ba80478dc6"
     },
     {
@@ -1227,8 +1256,7 @@
       "confidence": "원문 확인 필요",
       "source_type": "뉴스·기관자료",
       "final_source": "원문 제공기관",
-      "verification_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBWLTBMZHdHX0pHS05NRVFlS2Y4Mzg0S0pKSTBjdHAzX3hWWmdGM0wwN2ZuZEU3OUJ3YTd6bkQyQk1NNV9kX1p5RWVhWWZ4NW43NUF6QlZaX3hfSlY1WnBDZjN0TVVIQ0NNQ29QdzJn?oc=5",
-      "duplicate_count": 2
+      "verification_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBWLTBMZHdHX0pHS05NRVFlS2Y4Mzg0S0pKSTBjdHAzX3hWWmdGM0wwN2ZuZEU3OUJ3YTd6bkQyQk1NNV9kX1p5RWVhWWZ4NW43NUF6QlZaX3hfSlY1WnBDZjN0TVVIQ0NNQ29QdzJn?oc=5"
     },
     {
       "id": "6e12e977376e692fc2",
@@ -1251,8 +1279,7 @@
       "confidence": "원문 확인 필요",
       "source_type": "뉴스·기관자료",
       "final_source": "원문 제공기관",
-      "verification_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5UkFmcUJUc3l3NVVlRU1mT1RVZlBlMlZaaTVORzJJREpVWTdNSHJWX0FhMUoyc3JEYXdTLVczNTlQd2NLREliOUdzb3ZKNk9Ec0E3UHRtUVLSAVRBVV95cUxQRWhwTkVPUDQtUzRVWnNuRHllTTZaWGY1M18td24waGlFZ1BRVzlUaFBDbnJMZElpMWEzOXRFQkM0TVFsTmNQcER6aG1Cd3ZYZzZ5dms?oc=5",
-      "duplicate_count": 1
+      "verification_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5UkFmcUJUc3l3NVVlRU1mT1RVZlBlMlZaaTVORzJJREpVWTdNSHJWX0FhMUoyc3JEYXdTLVczNTlQd2NLREliOUdzb3ZKNk9Ec0E3UHRtUVLSAVRBVV95cUxQRWhwTkVPUDQtUzRVWnNuRHllTTZaWGY1M18td24waGlFZ1BRVzlUaFBDbnJMZElpMWEzOXRFQkM0TVFsTmNQcER6aG1Cd3ZYZzZ5dms?oc=5"
     },
     {
       "id": "e188405ff55a7f86f1",
@@ -1298,8 +1325,7 @@
       "confidence": "원문 확인 필요",
       "source_type": "뉴스·기관자료",
       "final_source": "원문 제공기관",
-      "verification_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5vOS1sbWs4LVZkY0ZNUWUtcUt1VVJScXNaVVNoRzJac0R3bTN6THFaVG9KVEJmRTZiVUpqeHFWVVVkb2FmOWc4QW9XUFphSlQ5eXc?oc=5",
-      "duplicate_count": 3
+      "verification_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5vOS1sbWs4LVZkY0ZNUWUtcUt1VVJScXNaVVNoRzJac0R3bTN6THFaVG9KVEJmRTZiVUpqeHFWVVVkb2FmOWc4QW9XUFphSlQ5eXc?oc=5"
     },
     {
       "id": "bd6ce2bef479e13b79",
@@ -1368,8 +1394,7 @@
       "confidence": "원문 확인 필요",
       "source_type": "뉴스·기관자료",
       "final_source": "원문 제공기관",
-      "verification_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE80bWI2LUVrbFIyMkVfdEVBempad2p2M1NVR1EtcDhoLUpaQWNpVWVCT05leDF2cGZIVVJjY0drNk9aUmpCa0gwaS1CRHFvS2xhbU1RMEkyV1JxLVBmWnVzUUxoT0lsQUVpcERzU2ZOLUtIU3lRLXM1dE1n?oc=5",
-      "duplicate_count": 1
+      "verification_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE80bWI2LUVrbFIyMkVfdEVBempad2p2M1NVR1EtcDhoLUpaQWNpVWVCT05leDF2cGZIVVJjY0drNk9aUmpCa0gwaS1CRHFvS2xhbU1RMEkyV1JxLVBmWnVzUUxoT0lsQUVpcERzU2ZOLUtIU3lRLXM1dE1n?oc=5"
     },
     {
       "id": "b8af8827af7b628a32",
@@ -1415,8 +1440,7 @@
       "confidence": "원문 확인 필요",
       "source_type": "뉴스·기관자료",
       "final_source": "원문 제공기관",
-      "verification_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1JR1J2c0xyYjA4c1JkcnJGem0wSmFmV2pjbE1Ya3Rsem5MOGRiYmduWmotVzd3YUVnbVRfclQ3NHlrWUN5YXd4QjY3RmpfcndYNjY0ZEFsWjItNDVtTFFwdk1OQ2p5MVdSU1VnRkFaRQ?oc=5",
-      "duplicate_count": 18
+      "verification_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1JR1J2c0xyYjA4c1JkcnJGem0wSmFmV2pjbE1Ya3Rsem5MOGRiYmduWmotVzd3YUVnbVRfclQ3NHlrWUN5YXd4QjY3RmpfcndYNjY0ZEFsWjItNDVtTFFwdk1OQ2p5MVdSU1VnRkFaRQ?oc=5"
     },
     {
       "id": "057ad7dcc6bef26d86",
@@ -1439,8 +1463,7 @@
       "confidence": "원문 확인 필요",
       "source_type": "뉴스·기관자료",
       "final_source": "원문 제공기관",
-      "verification_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sSllWUGZnVFRqaks5Y2ZLWUF5eWZMb0tQSG5rZHJnZHdaaGNGWmxRb01IbXRIUFdTTHdvUkJTcVRobF9OUXRPN243SjlOWjRJcWI3V3BMdkJGMkE?oc=5",
-      "duplicate_count": 1
+      "verification_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sSllWUGZnVFRqaks5Y2ZLWUF5eWZMb0tQSG5rZHJnZHdaaGNGWmxRb01IbXRIUFdTTHdvUkJTcVRobF9OUXRPN243SjlOWjRJcWI3V3BMdkJGMkE?oc=5"
     },
     {
       "id": "4c1adb4226133b7a23",
@@ -1532,8 +1555,7 @@
       "confidence": "원문 확인 필요",
       "source_type": "뉴스·기관자료",
       "final_source": "원문 제공기관",
-      "verification_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE55N0NCVmhYSU5kVG91UGpWa3R5V0VLUmJEWFVWc0tEa0dfWGprYUlkWkZKVUFiWmJfdUtRQXdHVi11MlpiUUJOdG5YQ2oyV29Nb3fSAVNBVV95cUxNZ0tUZG5GUHdyZXpwOE5YTm1EeGN1cHJtMVFnc25VN1RtX19FQ2lOQXNkQnJxUVFMblhyU0U2bFJWYk1pY0tURmZRTWMzb0RKSVg3VQ?oc=5",
-      "duplicate_count": 1
+      "verification_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE55N0NCVmhYSU5kVG91UGpWa3R5V0VLUmJEWFVWc0tEa0dfWGprYUlkWkZKVUFiWmJfdUtRQXdHVi11MlpiUUJOdG5YQ2oyV29Nb3fSAVNBVV95cUxNZ0tUZG5GUHdyZXpwOE5YTm1EeGN1cHJtMVFnc25VN1RtX19FQ2lOQXNkQnJxUVFMblhyU0U2bFJWYk1pY0tURmZRTWMzb0RKSVg3VQ?oc=5"
     },
     {
       "id": "dabb355663595d493a",
@@ -1556,8 +1578,7 @@
       "confidence": "원문 확인 필요",
       "source_type": "뉴스·기관자료",
       "final_source": "원문 제공기관",
-      "verification_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zZDNCVXBpZFFRNWJvU2dZekN2WmNKMDNDZXFMQ2xSQ0VlN204S1ZVSXpLQl9FdmluZlBaWG1Ra1N4NS1UV0dVUDJmbEpLY3NabS02dFVoT3lOREstQU0ycE5HVFppdHZZMmpyTnFaRznSAXRBVV95cUxOUnFScXh6TVpsRUU3U0lMeW9XYURJTmtKRS13ekc5YThkN18yWWROUzlKbzlrcktCUTZiT2M0cmduLXB2NklBbDcxamxnX0wyaFA2TnpIQ2NrSjRWenlCRUt1ZVdweE1zalMwQm9qaFZpNVJxbg?oc=5",
-      "duplicate_count": 9
+      "verification_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zZDNCVXBpZFFRNWJvU2dZekN2WmNKMDNDZXFMQ2xSQ0VlN204S1ZVSXpLQl9FdmluZlBaWG1Ra1N4NS1UV0dVUDJmbEpLY3NabS02dFVoT3lOREstQU0ycE5HVFppdHZZMmpyTnFaRznSAXRBVV95cUxOUnFScXh6TVpsRUU3U0lMeW9XYURJTmtKRS13ekc5YThkN18yWWROUzlKbzlrcktCUTZiT2M0cmduLXB2NklBbDcxamxnX0wyaFA2TnpIQ2NrSjRWenlCRUt1ZVdweE1zalMwQm9qaFZpNVJxbg?oc=5"
     },
     {
       "id": "7a12ad6f346d77931b",
@@ -1649,8 +1670,7 @@
       "confidence": "원문 확인 필요",
       "source_type": "뉴스·기관자료",
       "final_source": "원문 제공기관",
-      "verification_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9VUk1JaUs0UUZvMXNaSUYxLVhzOXJhZXFlVWxqbTY0RkI1aGdTREV4RkpqNTZISFZyNl9PRVd6WkZtMlIwUFNjOE1ZeGszTjJiUXBURHZERFNwVC1kRGNTdk1QdlQ2aWlzeUt2YUxn?oc=5",
-      "duplicate_count": 1
+      "verification_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9VUk1JaUs0UUZvMXNaSUYxLVhzOXJhZXFlVWxqbTY0RkI1aGdTREV4RkpqNTZISFZyNl9PRVd6WkZtMlIwUFNjOE1ZeGszTjJiUXBURHZERFNwVC1kRGNTdk1QdlQ2aWlzeUt2YUxn?oc=5"
     },
     {
       "id": "422ce1ebdcc25024fc",
@@ -1719,8 +1739,7 @@
       "confidence": "원문 확인 필요",
       "source_type": "뉴스·기관자료",
       "final_source": "원문 제공기관",
-      "verification_url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPUjZrd2xfS0J2emhxYUxBZVRmc1BHSngxdEkzMGpRRDlocnVoMzhPVkhSTmU4NWx6bjIySTN2aHNJUTNJcjRTbXMyeG5OVE1ja1BFeHFrSFlGaHJqc296YUJhOF9sOVdaVzJkSGZCd2VjU25ZNkw1djhCWXFpTWNrczRUZTZzblh0RTdtVTI1a0sxbVlwdnE4eDVCMHFLX29TME80UTM4OXJtX2JpaGU2My1uS2djem8ybGFDaDBLYzN4VHlYeEwxNlRoYnRMWjF0YVlCVlM3WV9zSnJQaU5oUTFOak5PY2tVQkEtQzFwb1l1cmJEc1RJX1h5MlBOSnR0Zm1XbThEeGdtOUlFZjc0V2pFQkVCMWo4Q2VnZUlKUFB2SWM?oc=5",
-      "duplicate_count": 1
+      "verification_url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPUjZrd2xfS0J2emhxYUxBZVRmc1BHSngxdEkzMGpRRDlocnVoMzhPVkhSTmU4NWx6bjIySTN2aHNJUTNJcjRTbXMyeG5OVE1ja1BFeHFrSFlGaHJqc296YUJhOF9sOVdaVzJkSGZCd2VjU25ZNkw1djhCWXFpTWNrczRUZTZzblh0RTdtVTI1a0sxbVlwdnE4eDVCMHFLX29TME80UTM4OXJtX2JpaGU2My1uS2djem8ybGFDaDBLYzN4VHlYeEwxNlRoYnRMWjF0YVlCVlM3WV9zSnJQaU5oUTFOak5PY2tVQkEtQzFwb1l1cmJEc1RJX1h5MlBOSnR0Zm1XbThEeGdtOUlFZjc0V2pFQkVCMWo4Q2VnZUlKUFB2SWM?oc=5"
     },
     {
       "id": "2c0e65b484f674baf8",
@@ -1743,8 +1762,7 @@
       "confidence": "원문 확인 필요",
       "source_type": "뉴스·기관자료",
       "final_source": "원문 제공기관",
-      "verification_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBGRW1CbTdma0FwUEpsWEpjald5aWw4Zlo4MXhPV2ZjWVIyOFo0ZkdhRktLUVJRNjNsWE5EU0JqeUY1UmMzVl9CbnhBQ2g3R2s3a09rcllBd0NpMmxEb2dmVm84eW9KVXQ0enBaelBHZUZSbEk?oc=5",
-      "duplicate_count": 7
+      "verification_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBGRW1CbTdma0FwUEpsWEpjald5aWw4Zlo4MXhPV2ZjWVIyOFo0ZkdhRktLUVJRNjNsWE5EU0JqeUY1UmMzVl9CbnhBQ2g3R2s3a09rcllBd0NpMmxEb2dmVm84eW9KVXQ0enBaelBHZUZSbEk?oc=5"
     },
     {
       "id": "8c86e4b33a5c882f6a",
@@ -1767,8 +1785,7 @@
       "confidence": "원문 확인 필요",
       "source_type": "뉴스·기관자료",
       "final_source": "원문 제공기관",
-      "verification_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52Y3VFalBPYUtLV2llbTlJd2lxREhxY29WLTB4LUFtNjhzVzhNaGJDS3BGSFpBMXJuVDZLT21DTzk5S2VXRjgyRS0tMklXUGxCRlU1SGJuQjJ3a0XSAWBBVV95cUxOOVVmZlEyNWp3S0NLS09LZ29jV0ZqNXpIRWxScU5KVDhYdGE0MURHTDBuNlN2aXdjV0NlUmdUY0ZwekxpY2pPOXRIYkl3Q2JmVUhaNnpKUlF1QzNabkk0Q0E?oc=5",
-      "duplicate_count": 1
+      "verification_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52Y3VFalBPYUtLV2llbTlJd2lxREhxY29WLTB4LUFtNjhzVzhNaGJDS3BGSFpBMXJuVDZLT21DTzk5S2VXRjgyRS0tMklXUGxCRlU1SGJuQjJ3a0XSAWBBVV95cUxOOVVmZlEyNWp3S0NLS09LZ29jV0ZqNXpIRWxScU5KVDhYdGE0MURHTDBuNlN2aXdjV0NlUmdUY0ZwekxpY2pPOXRIYkl3Q2JmVUhaNnpKUlF1QzNabkk0Q0E?oc=5"
     },
     {
       "id": "a8ab252735c3744d5c",
@@ -1791,8 +1808,7 @@
       "confidence": "원문 확인 필요",
       "source_type": "뉴스·기관자료",
       "final_source": "원문 제공기관",
-      "verification_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFOGEwZmxZYnhtMEQ5MXdUaDdUVFdNN1lqQUV3WGhOVEpwVmtXUUlVUDNiZHp4UzlkOXM1Y0dzUWh4V3VEYWd6RjNNdWdxLVJSNU95aUtiZFR1Qllf?oc=5",
-      "duplicate_count": 3
+      "verification_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFOGEwZmxZYnhtMEQ5MXdUaDdUVFdNN1lqQUV3WGhOVEpwVmtXUUlVUDNiZHp4UzlkOXM1Y0dzUWh4V3VEYWd6RjNNdWdxLVJSNU95aUtiZFR1Qllf?oc=5"
     },
     {
       "id": "109392a0a7902f4efd",
@@ -1819,7 +1835,6 @@
       "source_type": "뉴스·기관자료",
       "final_source": "원문 제공기관",
       "verification_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaTBQWkZZYTAta0MyeGY5OFU1ZTJ3ZHRqeGg0YjdqSjhodHZoWkJLNHZlRTNETEk5cHpfUklwOFlwQlJlSS1lYWtsb01DUTRzVjNtNVNVMF9EVHFTeVBGOFBObW92eEJOTmJyREF4WDNaR1BXZ1ZrbXJydHpaR1BWRA?oc=5",
-      "duplicate_count": 1,
       "ai_input_hash": "ff369eb0f2e10a46"
     },
     {
@@ -1843,8 +1858,7 @@
       "confidence": "원문 확인 필요",
       "source_type": "뉴스·기관자료",
       "final_source": "원문 제공기관",
-      "verification_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TS2xuNWMzdFhPMTZQUDMtZlowRjZqak5zVHA0ZGdrMnhSV01POWpmbUhsNnB4b1YxbUVBME1MVFk1MWhhSk1Qb0ltN1RRdjd3ZVZLWkVsUjFidDJZUW9rR21kdHVfV1FlbmQ1dNIBcEFVX3lxTE8tWE1QUlpOcVFSRDBwcWt4WEZTenE4V21WSndWWUxpRU96SWxOMFJzZXhOUEtzYkpNTTk1cXowN3BFU1pJbEVXa19DbVNUcVJyalJlT1hxejlVcEtURzBCTTFSWlgtMFdjbG9PbXJMMVg?oc=5",
-      "duplicate_count": 1
+      "verification_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TS2xuNWMzdFhPMTZQUDMtZlowRjZqak5zVHA0ZGdrMnhSV01POWpmbUhsNnB4b1YxbUVBME1MVFk1MWhhSk1Qb0ltN1RRdjd3ZVZLWkVsUjFidDJZUW9rR21kdHVfV1FlbmQ1dNIBcEFVX3lxTE8tWE1QUlpOcVFSRDBwcWt4WEZTenE4V21WSndWWUxpRU96SWxOMFJzZXhOUEtzYkpNTTk1cXowN3BFU1pJbEVXa19DbVNUcVJyalJlT1hxejlVcEtURzBCTTFSWlgtMFdjbG9PbXJMMVg?oc=5"
     },
     {
       "id": "4767b1f79fb2bd14b1",
@@ -1890,8 +1904,7 @@
       "confidence": "원문 확인 필요",
       "source_type": "뉴스·기관자료",
       "final_source": "원문 제공기관",
-      "verification_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5hSGxVMHhEc0pjdVpvQmdxREVyZ3c3ekc4S3NubXYycll1ZnpHazgydVYwYmRWYkdYbEYyOVp5TEIxY0RqcGpMNEI5RlhyQWg5SzVPQ2gyaWNvWFgwY25RZWZlbDJnZ0hIY25iRl9R?oc=5",
-      "duplicate_count": 1
+      "verification_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5hSGxVMHhEc0pjdVpvQmdxREVyZ3c3ekc4S3NubXYycll1ZnpHazgydVYwYmRWYkdYbEYyOVp5TEIxY0RqcGpMNEI5RlhyQWg5SzVPQ2gyaWNvWFgwY25RZWZlbDJnZ0hIY25iRl9R?oc=5"
     },
     {
       "id": "19c11d744d2e35cc86",
@@ -1937,8 +1950,7 @@
       "confidence": "원문 확인 필요",
       "source_type": "뉴스·기관자료",
       "final_source": "원문 제공기관",
-      "verification_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBZUWVsc3RLN1Fkdm5pa2sycVRjelJOYVV5enlyVXdweWVtOWhfNHZ3VWYwNXpaekRodjFYd205ZWlhd0dLV1FkdF9JSDBud09WcVFiWkZzUkFLVEVYVkFpMjhENA?oc=5",
-      "duplicate_count": 1
+      "verification_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBZUWVsc3RLN1Fkdm5pa2sycVRjelJOYVV5enlyVXdweWVtOWhfNHZ3VWYwNXpaekRodjFYd205ZWlhd0dLV1FkdF9JSDBud09WcVFiWkZzUkFLVEVYVkFpMjhENA?oc=5"
     },
     {
       "id": "87279312ba169bc3d0",
@@ -2007,8 +2019,7 @@
       "confidence": "원문 확인 필요",
       "source_type": "뉴스·기관자료",
       "final_source": "원문 제공기관",
-      "verification_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9sTnktaFFTbmM4QXVwblZUOUxRSnpLVHJFbnljNzhUb2lLLS1QX0RlNFNyRTdBWGRzZmk1WXhqMFkyNHdwdGV3cWNZNktPUTJDY1E?oc=5",
-      "duplicate_count": 1
+      "verification_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9sTnktaFFTbmM4QXVwblZUOUxRSnpLVHJFbnljNzhUb2lLLS1QX0RlNFNyRTdBWGRzZmk1WXhqMFkyNHdwdGV3cWNZNktPUTJDY1E?oc=5"
     },
     {
       "id": "f2c6e47802acdb7ccd",
@@ -2123,8 +2134,7 @@
       "confidence": "원문 확인 필요",
       "source_type": "뉴스·기관자료",
       "final_source": "원문 제공기관",
-      "verification_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pS2JBNWhQUzAtUmRjM3pVWFBtcWRxaXVEcVdOOWJGeTdMbU5NWXN0dGpaOEQxZEdHWXN4YXk2U1VpX0k1ZlhpdEtWY2N3TkxUcFk2NHFWUWJIQQ?oc=5",
-      "duplicate_count": 1
+      "verification_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pS2JBNWhQUzAtUmRjM3pVWFBtcWRxaXVEcVdOOWJGeTdMbU5NWXN0dGpaOEQxZEdHWXN4YXk2U1VpX0k1ZlhpdEtWY2N3TkxUcFk2NHFWUWJIQQ?oc=5"
     },
     {
       "id": "9589784b3a554c4eb0",
@@ -2147,8 +2157,7 @@
       "confidence": "원문 확인 필요",
       "source_type": "뉴스·기관자료",
       "final_source": "원문 제공기관",
-      "verification_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5oZUtpeWZrY3ktdzJ2c1AxVjlyRnRaaUR5WkxaTGRDSGZjUEgySHV3S2l0VlVla21EaUJ0dnRGU3BDSUJnaTlPdGdhWXo0Z1VwNXBkblo3Z1BxSlZsVFEyNmNTMks3bktZeUhEMlJXUQ?oc=5",
-      "duplicate_count": 1
+      "verification_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5oZUtpeWZrY3ktdzJ2c1AxVjlyRnRaaUR5WkxaTGRDSGZjUEgySHV3S2l0VlVla21EaUJ0dnRGU3BDSUJnaTlPdGdhWXo0Z1VwNXBkblo3Z1BxSlZsVFEyNmNTMks3bktZeUhEMlJXUQ?oc=5"
     },
     {
       "id": "39a101d18743c8730a",
@@ -2309,8 +2318,7 @@
       "confidence": "원문 확인 필요",
       "source_type": "뉴스·기관자료",
       "final_source": "원문 제공기관",
-      "verification_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fOTJzSlUxMlRuQVhJVFRCcVVsYUc3UGRxV1RBWWRyS2ZuR1ZKZ0hUTXEtdUZETjZfdVFvMkM2dDR3WG95X3p5T293VFZJeWlPa1JzUnNMZmtqSzIyZ0h1OUdXX3EtSERsNXg1U2VQZG1tUWlVOVHSAWZBVV95cUxNZXlaX29IbTRnQ2RnQXR5UncySFNfcGtyQjlfM05iSmJnMWtDX1JtYlJDNGtaZjRRUjZrN3hpa3lmZ3N5TTZBc1lwSEtJbndSakNXMGQwUVNGX0hHTWU4bm1ObGE1WHc?oc=5",
-      "duplicate_count": 1
+      "verification_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fOTJzSlUxMlRuQVhJVFRCcVVsYUc3UGRxV1RBWWRyS2ZuR1ZKZ0hUTXEtdUZETjZfdVFvMkM2dDR3WG95X3p5T293VFZJeWlPa1JzUnNMZmtqSzIyZ0h1OUdXX3EtSERsNXg1U2VQZG1tUWlVOVHSAWZBVV95cUxNZXlaX29IbTRnQ2RnQXR5UncySFNfcGtyQjlfM05iSmJnMWtDX1JtYlJDNGtaZjRRUjZrN3hpa3lmZ3N5TTZBc1lwSEtJbndSakNXMGQwUVNGX0hHTWU4bm1ObGE1WHc?oc=5"
     },
     {
       "id": "70fed78afad91647dd",
@@ -2471,8 +2479,7 @@
       "confidence": "원문 확인 필요",
       "source_type": "뉴스·기관자료",
       "final_source": "원문 제공기관",
-      "verification_url": "https://news.google.com/rss/articles/CBMi5AVBVV95cUxPU09KWms2X0FROGxrMzN3eTE3NVRrT285ZHRUR1o0cDJFMW5XQmdKd3hzaXFld3J6UjJabEtvcjh4c1l0TW1QRGM0TjM5cVFNbXFqdW1PVDBFZUFfeDVGLUptdzlublhjNmhsbldGZERyNGFfSjVnMWZ6OXFVd3VKX3Y0ZjlmYVl5TEZsRDN6MXdmX3luVHd2YlZ2ZDByTzRFaXJQLVlqakdFMWtzN0VNbW8xeTRNcHpnTXhwalpJeno3N0lwNXR6SjZ4elJrRV92MkVncUN6NmRDSTdwdUxJZVlYVVdLdHp1SnVyWlZJZ0g2RVZxY25KMUNtbUVkVE1xbWE2WEctWXdxclhhaFNFUEpJR1VoOXNYaGpna3U1Qlk5OVB1czNSU0R2dWVtbC11N29BaHN1SHpvN2dfWS1GWUR2c3RRek5FSGNsaTJ3aWNvSDhvVDg1YVNRRkN0UTduV1lPUU02QmRGa2JKU0VXeDRxU3ZTaHA0a2ZQQl94YVl6Vk40aXBGT0NwQ0RLdFE4RXQ0Uk04MHp4Z3lpUWM2WWhwbU9ud0R0N0Z3TG95SENNZEJuSFZxeV9xQXVRQ2JReERub19VZkR3YUxWaWZsUWUxTkFKUExqQVA4M2liUmZTU0xXTlJIaVZBS3FJQVJrMGdJdVRyNWdaUGRNdUI2bkZvR2haZG5kRzY5aGtsdWltUWp0M1ljb004NVhUT0lheVl5U1NHcDBwZmVVVFhYSVZ0LU05ZzRvRG5wVUZBdzdudnNfVXc3eVNXY2xQLVdDUTZCUjZyWkF3S2h5NFhSek90c3ZwVm82dTlwWHdWLUVzenRIQi1YZkVodWYxMk04bGliNW1XMDloVHlaUW1yNHBDcjFFRW1pSDJwcjU5LXc3cldNamlLT1NRT2pfSUJtMjl0R1gzQTRPU0xQWi1EWVFaWXRuMEhxNXRhNlloOUJQaDlIYUhRU19nY1h2cnppMnZFSA?oc=5",
-      "duplicate_count": 1
+      "verification_url": "https://news.google.com/rss/articles/CBMi5AVBVV95cUxPU09KWms2X0FROGxrMzN3eTE3NVRrT285ZHRUR1o0cDJFMW5XQmdKd3hzaXFld3J6UjJabEtvcjh4c1l0TW1QRGM0TjM5cVFNbXFqdW1PVDBFZUFfeDVGLUptdzlublhjNmhsbldGZERyNGFfSjVnMWZ6OXFVd3VKX3Y0ZjlmYVl5TEZsRDN6MXdmX3luVHd2YlZ2ZDByTzRFaXJQLVlqakdFMWtzN0VNbW8xeTRNcHpnTXhwalpJeno3N0lwNXR6SjZ4elJrRV92MkVncUN6NmRDSTdwdUxJZVlYVVdLdHp1SnVyWlZJZ0g2RVZxY25KMUNtbUVkVE1xbWE2WEctWXdxclhhaFNFUEpJR1VoOXNYaGpna3U1Qlk5OVB1czNSU0R2dWVtbC11N29BaHN1SHpvN2dfWS1GWUR2c3RRek5FSGNsaTJ3aWNvSDhvVDg1YVNRRkN0UTduV1lPUU02QmRGa2JKU0VXeDRxU3ZTaHA0a2ZQQl94YVl6Vk40aXBGT0NwQ0RLdFE4RXQ0Uk04MHp4Z3lpUWM2WWhwbU9ud0R0N0Z3TG95SENNZEJuSFZxeV9xQXVRQ2JReERub19VZkR3YUxWaWZsUWUxTkFKUExqQVA4M2liUmZTU0xXTlJIaVZBS3FJQVJrMGdJdVRyNWdaUGRNdUI2bkZvR2haZG5kRzY5aGtsdWltUWp0M1ljb004NVhUT0lheVl5U1NHcDBwZmVVVFhYSVZ0LU05ZzRvRG5wVUZBdzdudnNfVXc3eVNXY2xQLVdDUTZCUjZyWkF3S2h5NFhSek90c3ZwVm82dTlwWHdWLUVzenRIQi1YZkVodWYxMk04bGliNW1XMDloVHlaUW1yNHBDcjFFRW1pSDJwcjU5LXc3cldNamlLT1NRT2pfSUJtMjl0R1gzQTRPU0xQWi1EWVFaWXRuMEhxNXRhNlloOUJQaDlIYUhRU19nY1h2cnppMnZFSA?oc=5"
     },
     {
       "id": "5f32d1756c7247ac74",
@@ -2845,29 +2852,6 @@
       "source_type": "뉴스·기관자료",
       "final_source": "원문 제공기관",
       "verification_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1UdXRHaGI5UHEycV9WMklsS1Y3eEUxbW5iNUZlNW9uQ0Q2cUh5c21hUUFGRE1Qalc4T0N2ajh4bndibGFTUUNXT0VuZXBfa1NCbnJXREtqY2pNMGNZcmRZdGVR?oc=5"
-    },
-    {
-      "id": "06f19344a33b3031ca",
-      "category": "csr",
-      "subcategory": "csr",
-      "subcategory_label": "기업 사회공헌 사례",
-      "title": "일회성 기부 넘어 지속가능한 나눔문화로…시몬스 ‘하이파이브 셰어링 프로젝트 - 매일경제",
-      "summary": "일회성 기부 넘어 지속가능한 나눔문화로…시몬스 ‘하이파이브 셰어링 프로젝트 매일경제",
-      "source": "매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBreVlTTWVtNkU0Z2d4TFZYTFplZkpPaTh5Y0E1czFzS09QQXVXMU9EcWl2bkt1TnRwLUZUUWpWd3BIc1RfX2M5cDByY3JZTDBDX2IwVlR3?oc=5",
-      "published_at": "2026-12-02T08:43:23+00:00",
-      "keywords": [
-        "기부",
-        "지속가능"
-      ],
-      "priority": 4,
-      "ai_analyzed": false,
-      "insight": "",
-      "trend_tags": [],
-      "confidence": "원문 확인 필요",
-      "source_type": "뉴스·기관자료",
-      "final_source": "원문 제공기관",
-      "verification_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBreVlTTWVtNkU0Z2d4TFZYTFplZkpPaTh5Y0E1czFzS09QQXVXMU9EcWl2bkt1TnRwLUZUUWpWd3BIc1RfX2M5cDByY3JZTDBDX2IwVlR3?oc=5"
     },
     {
       "id": "1f7fc5d66b51dbd479",
@@ -3567,7 +3551,8 @@
       "confidence": "공식 KBS 자료",
       "source_type": "KBS 공식 회차·방송정보",
       "final_source": "KBS",
-      "verification_url": "https://vod.kbs.co.kr/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0877&program_id=PS-2026215217-01-000&broadcast_complete_yn=&local_station_code=00&section_code=05"
+      "verification_url": "https://vod.kbs.co.kr/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0877&program_id=PS-2026215217-01-000&broadcast_complete_yn=&local_station_code=00&section_code=05",
+      "duplicate_count": 1
     },
     {
       "id": "2d90a0ad2088227b7d",
@@ -3643,6 +3628,52 @@
       "source_type": "KBS 공식 회차·방송정보",
       "final_source": "KBS",
       "verification_url": "https://vod.kbs.co.kr/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0877&program_id=PS-2026197313-01-000&broadcast_complete_yn=&local_station_code=00&section_code=05",
+      "duplicate_count": 1
+    },
+    {
+      "id": "7ede9f30fd9d907832",
+      "category": "ngo",
+      "subcategory": "ngo",
+      "subcategory_label": "NGO 모금·사업",
+      "title": "#소식",
+      "summary": "26/4/30/YUcYIIQYYM_20260430094406.jpg\" alt=\"대한민국 아동성장환경지표\"> --> 소식 스토리 후원보고 <a href=\"/news/wholeList.do\" onclick=\"trackLnbC",
+      "source": "초록우산",
+      "url": "https://www.childfund.or.kr/contents/greenList.do",
+      "published_at": "2026-04-30T00:00:00+00:00",
+      "keywords": [
+        "후원"
+      ],
+      "priority": 2,
+      "ai_analyzed": false,
+      "insight": "",
+      "trend_tags": [],
+      "confidence": "공식 NGO 자료",
+      "source_type": "NGO 공식 홈페이지 직접수집",
+      "final_source": "초록우산",
+      "verification_url": "https://www.childfund.or.kr/contents/greenList.do",
+      "duplicate_count": 1
+    },
+    {
+      "id": "aeb74dd300efdf6b55",
+      "category": "ngo",
+      "subcategory": "ngo",
+      "subcategory_label": "NGO 모금·사업",
+      "title": "캠페인",
+      "summary": "nage/2025/12/19/UMQAccAUE_20251219102204.png\" alt=\"\"> --> 캠페인 캠페인 캠페인 후기 --> <a href=\"/camp/cpView20001582_main.do\" onclick=\"track",
+      "source": "초록우산",
+      "url": "https://www.childfund.or.kr/campaign/campaignList.do#reportReview",
+      "published_at": "2025-12-19T00:00:00+00:00",
+      "keywords": [
+        "캠페인"
+      ],
+      "priority": 2,
+      "ai_analyzed": false,
+      "insight": "",
+      "trend_tags": [],
+      "confidence": "공식 NGO 자료",
+      "source_type": "NGO 공식 홈페이지 직접수집",
+      "final_source": "초록우산",
+      "verification_url": "https://www.childfund.or.kr/campaign/campaignList.do#reportReview",
       "duplicate_count": 1
     },
     {
