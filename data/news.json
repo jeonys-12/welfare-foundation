@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T01:38:31.767569+00:00",
+  "updated_at": "2026-12-24T01:45:54.419513+00:00",
   "item_count": 150,
   "errors": [
     {
@@ -8,6 +8,14 @@
     },
     {
       "source": "NGO 공식 세이브더칠드런",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "NGO 공식 초록우산",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "source": "국내 공식 소방청",
       "error": "HTTP Error 404: Not Found"
     },
     {
@@ -65,7 +73,7 @@
       "summary": "공익법인의 설립·운영과 감독에 관한 기본 사항을 정한 현행 법률입니다.",
       "source": "국가법령정보센터",
       "url": "https://www.law.go.kr/법령/공익법인의설립ㆍ운영에관한법률",
-      "published_at": "2026-12-23T01:37:51.061724+00:00",
+      "published_at": "2026-12-24T01:44:26.573610+00:00",
       "keywords": [
         "공익법인",
         "법인세법",
@@ -83,8 +91,33 @@
       "final_source": "국가법령정보센터",
       "verification_url": "https://www.law.go.kr/법령/공익법인의설립ㆍ운영에관한법률",
       "official_baseline": true,
-      "verified_at": "2026-12-23T01:37:51.061724+00:00",
+      "verified_at": "2026-12-24T01:44:26.573610+00:00",
       "ai_input_hash": "2549a93e46f637fa"
+    },
+    {
+      "id": "832a83989bc5679da1",
+      "category": "ngo",
+      "subcategory": "ngo",
+      "subcategory_label": "NGO 모금·사업",
+      "title": "조일상운(주) 정대훈 대표, 취약계층 아동 후원금 1,110만 원 전달 - 울산종합일보",
+      "summary": "조일상운(주) 정대훈 대표, 취약계층 아동 후원금 1,110만 원 전달 울산종합일보",
+      "source": "울산종합일보",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBWRWpsYndoM2RrRW9fanlLcjF0VHVnRHNfV1pITnY3TjFiNm5INkxwUXlPakVJbEdUSVB3MTFfWmdMWS1pUlNTVGhua2JaM3lZakl4OXRGSnREdXAtM3V5U05ZVDkyOVlURGNwN1Fn?oc=5",
+      "published_at": "2026-12-23T04:27:54+00:00",
+      "keywords": [
+        "후원",
+        "후원금",
+        "취약계층"
+      ],
+      "priority": 5,
+      "ai_analyzed": false,
+      "insight": "",
+      "trend_tags": [],
+      "confidence": "원문 확인 필요",
+      "source_type": "뉴스·기관자료",
+      "final_source": "원문 제공기관",
+      "verification_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBWRWpsYndoM2RrRW9fanlLcjF0VHVnRHNfV1pITnY3TjFiNm5INkxwUXlPakVJbEdUSVB3MTFfWmdMWS1pUlNTVGhua2JaM3lZakl4OXRGSnREdXAtM3V5U05ZVDkyOVlURGNwN1Fn?oc=5",
+      "duplicate_count": 1
     },
     {
       "id": "875677ec4b97098bc9",
@@ -158,7 +191,7 @@
       "source_type": "뉴스·기관자료",
       "final_source": "원문 제공기관",
       "verification_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE81eFhtNkVqV19rZDZLSWF6WUlJbnVVOWVGUVlxSloySVBZWjBFQ05iTHBLOE1lNzM2RUpkU1ZlNXZ3QkozVk5QZ3FUSUVVVm94MHNpT2ttbFlXNGkxZFJwNVREN3ZiaWNn?oc=5",
-      "duplicate_count": 2
+      "duplicate_count": 1
     },
     {
       "id": "fc2a2ca5ca316016ee",
@@ -476,6 +509,30 @@
       "verification_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4wVHlKd19rb2NKZlc1cG9sZlJaQjNzZHNXOWR2R3J4Z01BdUY0eHdfMEtLbGpaM0dtWi1fTm81V25DLTRZQS04OGJhM0l6czY0a1BqZnJ6M2xZSmJCZVF2MU1sQjNTMF82S0lJcFFB?oc=5"
     },
     {
+      "id": "511f0c77eb2a04bb75",
+      "category": "ngo",
+      "subcategory": "ngo",
+      "subcategory_label": "NGO 모금·사업",
+      "title": "자립 전문 국제구호개발 NGO | 후원을 멈추는 후원 - 월드비전",
+      "summary": "자립 전문 국제구호개발 NGO | 후원을 멈추는 후원 월드비전",
+      "source": "월드비전",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0yWlVMeWpjaTAteWswVlpkeG9NWGtZQjZ5U3NITEd1ZEwyNno3Rno2R2ZrSjFtbFBoTDhmbWhucEJ5RV9qVWhRYnVoWVhUd1F5Z2ctVQ?oc=5",
+      "published_at": "2026-12-08T07:48:52+00:00",
+      "keywords": [
+        "NGO",
+        "후원",
+        "구호"
+      ],
+      "priority": 5,
+      "ai_analyzed": false,
+      "insight": "",
+      "trend_tags": [],
+      "confidence": "원문 확인 필요",
+      "source_type": "뉴스·기관자료",
+      "final_source": "원문 제공기관",
+      "verification_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0yWlVMeWpjaTAteWswVlpkeG9NWGtZQjZ5U3NITEd1ZEwyNno3Rno2R2ZrSjFtbFBoTDhmbWhucEJ5RV9qVWhRYnVoWVhUd1F5Z2ctVQ?oc=5"
+    },
+    {
       "id": "4f9fd6843574f78515",
       "category": "ngo",
       "subcategory": "ngo",
@@ -742,7 +799,7 @@
       "source_type": "뉴스·기관자료",
       "final_source": "원문 제공기관",
       "verification_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xT0FXbURzZklDbU8xdDV6aXJxdkkyVzhUU09RTDlHZU5Sbl9ZWE1xbnpjUm1iOVN6UllqS2o3Nk5iZV9LSjZTTXN1Y3NYMnZabXhFS1FGNW9ReVk?oc=5",
-      "duplicate_count": 2
+      "duplicate_count": 1
     },
     {
       "id": "aef8c0559cc63eb9a2",
@@ -1082,19 +1139,20 @@
       "verification_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZEpmM2k2d2NabUVUUXU5TmRHYlRkc0ppQW13OUkyZ2JSZTE2amlFNmFkWjV6SkdHZUNqMWoxby1KbGdxdDh3Zk9aVEdpejhqR0VVZmtjcmpYS0lMN0JmRHpkMURwWkhSaGhNamFhNEZiNmFxN1dFdkdkbFU0bjhKcjh5aw?oc=5"
     },
     {
-      "id": "1bf948741f9c52993c",
+      "id": "c91d14657982332fd2",
       "category": "ngo",
       "subcategory": "ngo",
       "subcategory_label": "NGO 모금·사업",
-      "title": "자립 전문 국제구호개발 NGO | 후원을 멈추는 후원 - 월드비전 - 월드비전",
-      "summary": "자립 전문 국제구호개발 NGO | 후원을 멈추는 후원 - 월드비전 월드비전",
-      "source": "월드비전",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5jNDg5c2NKOHR2bDVfZDBTX3p3ZFU2dGtfNVNBcVZxQl9NN1FRUnlWeEJSaWY3NWhMcGlydDdYdkZqT09O?oc=5",
-      "published_at": "2006-04-19T20:15:14+00:00",
+      "title": "공식 UN 산하 아동구호기관 - 긴급구호아동기금, 어린이후원, 국제아동정기후원 | 유니세프한국위원회 - 유니세프",
+      "summary": "공식 UN 산하 아동구호기관 - 긴급구호아동기금, 어린이후원, 국제아동정기후원 | 유니세프한국위원회 유니세프",
+      "source": "유니세프",
+      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE9iUGpQUGJTcTY5SGhlQXhKbzl0SEJpQ21tamhOT1JYSndGNEc1RmJKZlVnQ2QwcDAwUVExa2hn?oc=5",
+      "published_at": "2007-02-23T14:43:57+00:00",
       "keywords": [
-        "NGO",
         "후원",
-        "구호"
+        "구호",
+        "긴급구호",
+        "정기후원"
       ],
       "priority": 5,
       "ai_analyzed": false,
@@ -1103,7 +1161,7 @@
       "confidence": "원문 확인 필요",
       "source_type": "뉴스·기관자료",
       "final_source": "원문 제공기관",
-      "verification_url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5jNDg5c2NKOHR2bDVfZDBTX3p3ZFU2dGtfNVNBcVZxQl9NN1FRUnlWeEJSaWY3NWhMcGlydDdYdkZqT09O?oc=5"
+      "verification_url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE9iUGpQUGJTcTY5SGhlQXhKbzl0SEJpQ21tamhOT1JYSndGNEc1RmJKZlVnQ2QwcDAwUVExa2hn?oc=5"
     },
     {
       "id": "997366efcb6db5a07d",
@@ -1114,7 +1172,7 @@
       "summary": "기획재정부가 발표하는 세제개편안과 세법개정안의 최신 원문을 확인합니다.",
       "source": "기획재정부",
       "url": "https://www.moef.go.kr/",
-      "published_at": "2026-12-23T01:37:51.061724+00:00",
+      "published_at": "2026-12-24T01:44:26.573610+00:00",
       "keywords": [
         "공익법인",
         "세법개정",
@@ -1134,7 +1192,7 @@
       "final_source": "기획재정부",
       "verification_url": "https://www.moef.go.kr/",
       "official_baseline": true,
-      "verified_at": "2026-12-23T01:37:51.061724+00:00",
+      "verified_at": "2026-12-24T01:44:26.573610+00:00",
       "ai_input_hash": "8910a8e560985b68"
     },
     {
@@ -1146,7 +1204,7 @@
       "summary": "공익법인의 법인세·기부금 과세와 관련된 현행 법률입니다.",
       "source": "국가법령정보센터",
       "url": "https://www.law.go.kr/법령/법인세법",
-      "published_at": "2026-12-23T01:37:51.061724+00:00",
+      "published_at": "2026-12-24T01:44:26.573610+00:00",
       "keywords": [
         "공익법인",
         "법인세법",
@@ -1164,7 +1222,7 @@
       "final_source": "국가법령정보센터",
       "verification_url": "https://www.law.go.kr/법령/법인세법",
       "official_baseline": true,
-      "verified_at": "2026-12-23T01:37:51.061724+00:00",
+      "verified_at": "2026-12-24T01:44:26.573610+00:00",
       "ai_input_hash": "8724a825a0fd0e76"
     },
     {
@@ -1176,7 +1234,7 @@
       "summary": "공익법인의 법인세·기부금 과세와 관련된 현행 시행령입니다.",
       "source": "국가법령정보센터",
       "url": "https://www.law.go.kr/법령/법인세법시행령",
-      "published_at": "2026-12-23T01:37:51.061724+00:00",
+      "published_at": "2026-12-24T01:44:26.573610+00:00",
       "keywords": [
         "공익법인",
         "법인세법",
@@ -1194,7 +1252,7 @@
       "final_source": "국가법령정보센터",
       "verification_url": "https://www.law.go.kr/법령/법인세법시행령",
       "official_baseline": true,
-      "verified_at": "2026-12-23T01:37:51.061724+00:00",
+      "verified_at": "2026-12-24T01:44:26.573610+00:00",
       "ai_input_hash": "1359bf2cd7a33bc7"
     },
     {
@@ -1206,7 +1264,7 @@
       "summary": "공익법인의 설립·운영과 감독에 필요한 세부 사항을 정한 현행 시행령입니다.",
       "source": "국가법령정보센터",
       "url": "https://www.law.go.kr/법령/공익법인의설립ㆍ운영에관한법률시행령",
-      "published_at": "2026-12-23T01:37:51.061724+00:00",
+      "published_at": "2026-12-24T01:44:26.573610+00:00",
       "keywords": [
         "공익법인",
         "법인세법",
@@ -1224,7 +1282,7 @@
       "final_source": "국가법령정보센터",
       "verification_url": "https://www.law.go.kr/법령/공익법인의설립ㆍ운영에관한법률시행령",
       "official_baseline": true,
-      "verified_at": "2026-12-23T01:37:51.061724+00:00",
+      "verified_at": "2026-12-24T01:44:26.573610+00:00",
       "ai_input_hash": "a193a9d179f2b312"
     },
     {
@@ -1236,7 +1294,7 @@
       "summary": "공익법인의 출연재산과 사후관리 의무에 관한 현행 법률입니다.",
       "source": "국가법령정보센터",
       "url": "https://www.law.go.kr/법령/상속세및증여세법",
-      "published_at": "2026-12-23T01:37:51.061724+00:00",
+      "published_at": "2026-12-24T01:44:26.573610+00:00",
       "keywords": [
         "공익법인",
         "증여세",
@@ -1255,7 +1313,7 @@
       "final_source": "국가법령정보센터",
       "verification_url": "https://www.law.go.kr/법령/상속세및증여세법",
       "official_baseline": true,
-      "verified_at": "2026-12-23T01:37:51.061724+00:00",
+      "verified_at": "2026-12-24T01:44:26.573610+00:00",
       "ai_input_hash": "a8741be173e4282c"
     },
     {
@@ -1267,7 +1325,7 @@
       "summary": "공익법인의 출연재산과 사후관리 세부기준에 관한 현행 시행령입니다.",
       "source": "국가법령정보센터",
       "url": "https://www.law.go.kr/법령/상속세및증여세법시행령",
-      "published_at": "2026-12-23T01:37:51.061724+00:00",
+      "published_at": "2026-12-24T01:44:26.573610+00:00",
       "keywords": [
         "공익법인",
         "증여세",
@@ -1286,7 +1344,7 @@
       "final_source": "국가법령정보센터",
       "verification_url": "https://www.law.go.kr/법령/상속세및증여세법시행령",
       "official_baseline": true,
-      "verified_at": "2026-12-23T01:37:51.061724+00:00",
+      "verified_at": "2026-12-24T01:44:26.573610+00:00",
       "ai_input_hash": "2d55870f9d464f56"
     },
     {
@@ -1298,7 +1356,7 @@
       "summary": "대기업집단 소속 공익법인의 의결권 제한 등 관련 규정을 확인합니다.",
       "source": "국가법령정보센터",
       "url": "https://www.law.go.kr/법령/독점규제및공정거래에관한법률",
-      "published_at": "2026-12-23T01:37:51.061724+00:00",
+      "published_at": "2026-12-24T01:44:26.573610+00:00",
       "keywords": [
         "공익법인",
         "공정거래",
@@ -1317,7 +1375,7 @@
       "final_source": "국가법령정보센터",
       "verification_url": "https://www.law.go.kr/법령/독점규제및공정거래에관한법률",
       "official_baseline": true,
-      "verified_at": "2026-12-23T01:37:51.061724+00:00",
+      "verified_at": "2026-12-24T01:44:26.573610+00:00",
       "ai_input_hash": "988afc5e86b5d38f"
     },
     {
@@ -1329,7 +1387,7 @@
       "summary": "공익법인 회계처리와 재무제표 작성에 적용되는 현행 회계기준입니다.",
       "source": "국가법령정보센터",
       "url": "https://www.law.go.kr/행정규칙/공익법인회계기준",
-      "published_at": "2026-12-23T01:37:51.061724+00:00",
+      "published_at": "2026-12-24T01:44:26.573610+00:00",
       "keywords": [
         "공익법인",
         "회계기준",
@@ -1348,8 +1406,311 @@
       "final_source": "국가법령정보센터",
       "verification_url": "https://www.law.go.kr/행정규칙/공익법인회계기준",
       "official_baseline": true,
-      "verified_at": "2026-12-23T01:37:51.061724+00:00",
+      "verified_at": "2026-12-24T01:44:26.573610+00:00",
       "ai_input_hash": "040e17ba80478dc6"
+    },
+    {
+      "id": "275d61f88386c6e076",
+      "category": "csr",
+      "subcategory": "csr",
+      "subcategory_label": "기업 사회공헌 사례",
+      "title": "“얼마를 줬나보다 무엇을 바꿨나”…ESG 이후 기업 사회공헌의 방향은 - 더나은미래",
+      "summary": "“얼마를 줬나보다 무엇을 바꿨나”…ESG 이후 기업 사회공헌의 방향은 더나은미래",
+      "source": "더나은미래",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wTUNBZU9hQzVMNkVDZDlPV09DMWpGWHptM1JrQUx6NldJSXUyQzNTSloxNjVqNTVsUDUxZUZJQVBQMllmclljOEpCRVJMT3VSMlE?oc=5",
+      "published_at": "2026-12-24T01:28:00+00:00",
+      "keywords": [
+        "사회공헌",
+        "ESG"
+      ],
+      "priority": 4,
+      "ai_analyzed": false,
+      "insight": "",
+      "trend_tags": [],
+      "confidence": "원문 확인 필요",
+      "source_type": "뉴스·기관자료",
+      "final_source": "원문 제공기관",
+      "verification_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wTUNBZU9hQzVMNkVDZDlPV09DMWpGWHptM1JrQUx6NldJSXUyQzNTSloxNjVqNTVsUDUxZUZJQVBQMllmclljOEpCRVJMT3VSMlE?oc=5"
+    },
+    {
+      "id": "36efcd120fb84f6c01",
+      "category": "ngo",
+      "subcategory": "ngo",
+      "subcategory_label": "NGO 모금·사업",
+      "title": "신세계아이앤씨, 임직원 참여 나눔 캠페인...희망 키트 150개 전달 - 이투데이",
+      "summary": "신세계아이앤씨, 임직원 참여 나눔 캠페인...희망 키트 150개 전달 이투데이",
+      "source": "이투데이",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE52NTBOMEhDcHhzWGhfSWtqTDRJR29qNERmOENuZFExTC1tVDVwblNmaXdHSF80MU55VjduM0lvYWFPdXc5V3l5R3hTWDBSUThpYlM3YQ?oc=5",
+      "published_at": "2026-12-24T00:06:00+00:00",
+      "keywords": [
+        "나눔",
+        "캠페인"
+      ],
+      "priority": 4,
+      "ai_analyzed": false,
+      "insight": "",
+      "trend_tags": [],
+      "confidence": "원문 확인 필요",
+      "source_type": "뉴스·기관자료",
+      "final_source": "원문 제공기관",
+      "verification_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE52NTBOMEhDcHhzWGhfSWtqTDRJR29qNERmOENuZFExTC1tVDVwblNmaXdHSF80MU55VjduM0lvYWFPdXc5V3l5R3hTWDBSUThpYlM3YQ?oc=5"
+    },
+    {
+      "id": "83fabe0133b3d9495b",
+      "category": "disaster",
+      "subcategory": "disaster_kr",
+      "subcategory_label": "국내 재해",
+      "title": "12.22일 충남 서천 지진 관련 중대본 보고서(12.23. 23시 기준)",
+      "summary": "rwYK4jyEdxh84ZUuxOaw0iXq9vs_r_DDhkGqVu.node30\" alt=\"첨부파일\" /> 상황담당관 2026.12.24. 296 5632 12.22일 충남 서천 지진 관련 중대본 보고서(12.23. 23시 기준) 상황담당관 2026.12.23. 288 <",
+      "source": "행정안전부",
+      "url": "https://www.mois.go.kr/frt/bbs/type001/commonSelectBoardArticle.do;jsessionid=pNrwYK4jyEdxh84ZUuxOaw0iXq9vs_r_DDhkGqVu.node30?bbsId=BBSMSTR_000000000336&nttId=132071",
+      "published_at": "2026-12-24T00:00:00+00:00",
+      "keywords": [
+        "지진",
+        "중대본"
+      ],
+      "priority": 4,
+      "ai_analyzed": false,
+      "insight": "",
+      "trend_tags": [],
+      "confidence": "공식기관 자료",
+      "source_type": "국내 공식기관 직접수집",
+      "final_source": "행정안전부",
+      "verification_url": "https://www.mois.go.kr/frt/bbs/type001/commonSelectBoardArticle.do;jsessionid=pNrwYK4jyEdxh84ZUuxOaw0iXq9vs_r_DDhkGqVu.node30?bbsId=BBSMSTR_000000000336&nttId=132071",
+      "duplicate_count": 5
+    },
+    {
+      "id": "b5727fdc6d003ae667",
+      "category": "ngo",
+      "subcategory": "ngo",
+      "subcategory_label": "NGO 모금·사업",
+      "title": "GC녹십자, 희귀질환자·지역 취약계층 지원 위해 2억 기부 - 뉴스1",
+      "summary": "GC녹십자, 희귀질환자·지역 취약계층 지원 위해 2억 기부 뉴스1",
+      "source": "뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1YWENKd3dPdlFVTm9Fb2x5NGQwNzRIZkx2RHpSZEVVY2UyLVFyaUlSNVdtWGJTQXlZNjNnZkV3NWV5eVpRdFdTdTdqdEc2eG45WVE?oc=5",
+      "published_at": "2026-12-23T23:50:07+00:00",
+      "keywords": [
+        "기부",
+        "취약계층"
+      ],
+      "priority": 4,
+      "ai_analyzed": false,
+      "insight": "",
+      "trend_tags": [],
+      "confidence": "원문 확인 필요",
+      "source_type": "뉴스·기관자료",
+      "final_source": "원문 제공기관",
+      "verification_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1YWENKd3dPdlFVTm9Fb2x5NGQwNzRIZkx2RHpSZEVVY2UyLVFyaUlSNVdtWGJTQXlZNjNnZkV3NWV5eVpRdFdTdTdqdEc2eG45WVE?oc=5"
+    },
+    {
+      "id": "e4c66613a46fe6eeb9",
+      "category": "ngo",
+      "subcategory": "ngo",
+      "subcategory_label": "NGO 모금·사업",
+      "title": "[게시판] 유니세프 함평군후원회, 지구촌 어린이 지원 500만원 기부 - 연합뉴스 한민족센터",
+      "summary": "[게시판] 유니세프 함평군후원회, 지구촌 어린이 지원 500만원 기부 연합뉴스 한민족센터",
+      "source": "연합뉴스 한민족센터",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9QeEc1NmhETS02aE1xa2ozcUs5ZmpaMk1UcDVqYXVZdFFKNUZOZHNlWEl5WXhkSkJsQWRSQ053Rk9TR3BxT0xtbm4xbldiMU5ESXhzZFhNcHNoTXA2NTBTMjBqalRzMzlpZEw2b3M2R0h2MTd0?oc=5",
+      "published_at": "2026-12-23T23:15:50+00:00",
+      "keywords": [
+        "후원",
+        "기부"
+      ],
+      "priority": 4,
+      "ai_analyzed": false,
+      "insight": "",
+      "trend_tags": [],
+      "confidence": "원문 확인 필요",
+      "source_type": "뉴스·기관자료",
+      "final_source": "원문 제공기관",
+      "verification_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9QeEc1NmhETS02aE1xa2ozcUs5ZmpaMk1UcDVqYXVZdFFKNUZOZHNlWEl5WXhkSkJsQWRSQ053Rk9TR3BxT0xtbm4xbldiMU5ESXhzZFhNcHNoTXA2NTBTMjBqalRzMzlpZEw2b3M2R0h2MTd0?oc=5",
+      "duplicate_count": 1
+    },
+    {
+      "id": "e46564037c1c877e3c",
+      "category": "csr",
+      "subcategory": "csr",
+      "subcategory_label": "기업 사회공헌 사례",
+      "title": "[ESG] 2026년 기업 사회공헌 키워드 ’지역사회‘…확대 위해 세제 지원 필요 - 대한데일리",
+      "summary": "[ESG] 2026년 기업 사회공헌 키워드 ’지역사회‘…확대 위해 세제 지원 필요 대한데일리",
+      "source": "대한데일리",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZQlVQNDNJOGh1VGlUdV8wcWpHcGNsTFhDZi13aXB2WDU3MHcxMGtjSWZVTzV0SUIzMjlNTEx0T1pUbnpfaUtMSzVYNDU2bVVOdHVYY0N2YjRHdXdJejgwY2ZmWUdjSGtMSk1n?oc=5",
+      "published_at": "2026-12-23T09:06:36+00:00",
+      "keywords": [
+        "사회공헌",
+        "ESG"
+      ],
+      "priority": 4,
+      "ai_analyzed": false,
+      "insight": "",
+      "trend_tags": [],
+      "confidence": "원문 확인 필요",
+      "source_type": "뉴스·기관자료",
+      "final_source": "원문 제공기관",
+      "verification_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZQlVQNDNJOGh1VGlUdV8wcWpHcGNsTFhDZi13aXB2WDU3MHcxMGtjSWZVTzV0SUIzMjlNTEx0T1pUbnpfaUtMSzVYNDU2bVVOdHVYY0N2YjRHdXdJejgwY2ZmWUdjSGtMSk1n?oc=5"
+    },
+    {
+      "id": "26ebb712dc8eaa11b0",
+      "category": "ngo",
+      "subcategory": "ngo",
+      "subcategory_label": "NGO 모금·사업",
+      "title": "해진공, 취약계층에 겨울철 식사 1만3000끼 지원…2억 원 후원 - 미디어펜",
+      "summary": "해진공, 취약계층에 겨울철 식사 1만3000끼 지원…2억 원 후원 미디어펜",
+      "source": "미디어펜",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPTHpCSjJ1UGhMVUF6VE5wQzZlUXk3WVQ5TzRCZkJETGc2NUJFSDlLaFdjYTRlczI3dTZUeUhtcktVS2oyZEYxYi0yeVFwT1FWYXI2aNIBWEFVX3lxTE5XWmJ6UTNlcElxQlhvVm0wX2FTYkR5VEpoeGlCQ3RSOGMzaEZObFBxdGEtLWppWHUxa3RuS0JSZjc4aXVKRXU3Wm5BbzE1UzA1eC1tSXl3NnE?oc=5",
+      "published_at": "2026-12-23T07:46:33+00:00",
+      "keywords": [
+        "후원",
+        "취약계층"
+      ],
+      "priority": 4,
+      "ai_analyzed": false,
+      "insight": "",
+      "trend_tags": [],
+      "confidence": "원문 확인 필요",
+      "source_type": "뉴스·기관자료",
+      "final_source": "원문 제공기관",
+      "verification_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPTHpCSjJ1UGhMVUF6VE5wQzZlUXk3WVQ5TzRCZkJETGc2NUJFSDlLaFdjYTRlczI3dTZUeUhtcktVS2oyZEYxYi0yeVFwT1FWYXI2aNIBWEFVX3lxTE5XWmJ6UTNlcElxQlhvVm0wX2FTYkR5VEpoeGlCQ3RSOGMzaEZObFBxdGEtLWppWHUxa3RuS0JSZjc4aXVKRXU3Wm5BbzE1UzA1eC1tSXl3NnE?oc=5"
+    },
+    {
+      "id": "1aa64fff56e7d65504",
+      "category": "ngo",
+      "subcategory": "ngo",
+      "subcategory_label": "NGO 모금·사업",
+      "title": "굿네이버스 대구사업본부, 국공립한신더휴팰리스어린이집과 후원금 '전달식' 진행 - 굿네이버스",
+      "summary": "굿네이버스 대구사업본부, 국공립한신더휴팰리스어린이집과 후원금 '전달식' 진행 굿네이버스",
+      "source": "굿네이버스",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE93cjN0UllnVlU0dHRnTi1FbF8zU3pZVFlwbHZCb081Mm9xeVFHRHAwMHR1ck84UlZROEVnWEstSlkyQ1RCRFcwWkI0bVpNWnVLRHZDZ3Etb3BxdzdkUUtROXByMA?oc=5",
+      "published_at": "2026-12-23T06:41:15+00:00",
+      "keywords": [
+        "후원",
+        "후원금"
+      ],
+      "priority": 4,
+      "ai_analyzed": false,
+      "insight": "",
+      "trend_tags": [],
+      "confidence": "원문 확인 필요",
+      "source_type": "뉴스·기관자료",
+      "final_source": "원문 제공기관",
+      "verification_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE93cjN0UllnVlU0dHRnTi1FbF8zU3pZVFlwbHZCb081Mm9xeVFHRHAwMHR1ck84UlZROEVnWEstSlkyQ1RCRFcwWkI0bVpNWnVLRHZDZ3Etb3BxdzdkUUtROXByMA?oc=5"
+    },
+    {
+      "id": "94802397bcbc6eaccd",
+      "category": "ngo",
+      "subcategory": "ngo",
+      "subcategory_label": "NGO 모금·사업",
+      "title": "식품산업협회, 회원사 6곳과 3억5만원 상당 후원품 기부 - 아이뉴스24",
+      "summary": "식품산업협회, 회원사 6곳과 3억5만원 상당 후원품 기부 아이뉴스24",
+      "source": "아이뉴스24",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBYWHZJUW5KazhkWlotTWk2Xy1XLVU4NFQtYzBJZ1A3dHV5aE84bEpGai13RnB2aXE3RGFheDYwTFR0djFBRlBFR1BfQQ?oc=5",
+      "published_at": "2026-12-23T06:07:39+00:00",
+      "keywords": [
+        "후원",
+        "기부"
+      ],
+      "priority": 4,
+      "ai_analyzed": false,
+      "insight": "",
+      "trend_tags": [],
+      "confidence": "원문 확인 필요",
+      "source_type": "뉴스·기관자료",
+      "final_source": "원문 제공기관",
+      "verification_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBYWHZJUW5KazhkWlotTWk2Xy1XLVU4NFQtYzBJZ1A3dHV5aE84bEpGai13RnB2aXE3RGFheDYwTFR0djFBRlBFR1BfQQ?oc=5"
+    },
+    {
+      "id": "a500c49ad4bbba44df",
+      "category": "ngo",
+      "subcategory": "ngo",
+      "subcategory_label": "NGO 모금·사업",
+      "title": "[2027 대한적십자사 X 블루 아카이브 신규 캠페인 예고] ‘Saving Lives, Together!’ 캠페인에 보내주신 선생님들의 따뜻한 관심과 성원에 힘입어, 대한적십자사와 함께하는 헌혈 이벤트가 2027년 2월에 다시 찾아올 예정입니다!🩸 생명을 살리는 소중한 나눔이 이어질 수 - X",
+      "summary": "[2027 대한적십자사 X 블루 아카이브 신규 캠페인 예고] ‘Saving Lives, Together!’ 캠페인에 보내주신 선생님들의 따뜻한 관심과 성원에 힘입어, 대한적십자사와 함께하는 헌혈 이벤트가 2027년 2월에 다시 찾아올 예정입니다!🩸 생명을 살리는 소중한 나눔이 이어질 수 X",
+      "source": "X",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBfQzZzQ0ZiZHg5N3hmVm1nVVF2ZFZhdlpuMUtRM2lGUWZYT1VQbldDWkdPRVVzTHcxVTcwcHlQcjRYaDN1ZnFVOUlTSlp4Tmh6MWhjd2g4WnZmT3g3Z0sweTQyVWFaUQ?oc=5",
+      "published_at": "2026-12-23T05:00:00+00:00",
+      "keywords": [
+        "나눔",
+        "캠페인"
+      ],
+      "priority": 4,
+      "ai_analyzed": false,
+      "insight": "",
+      "trend_tags": [],
+      "confidence": "원문 확인 필요",
+      "source_type": "뉴스·기관자료",
+      "final_source": "원문 제공기관",
+      "verification_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBfQzZzQ0ZiZHg5N3hmVm1nVVF2ZFZhdlpuMUtRM2lGUWZYT1VQbldDWkdPRVVzTHcxVTcwcHlQcjRYaDN1ZnFVOUlTSlp4Tmh6MWhjd2g4WnZmT3g3Z0sweTQyVWFaUQ?oc=5",
+      "duplicate_count": 1
+    },
+    {
+      "id": "1c29d3e51512eb3652",
+      "category": "ngo",
+      "subcategory": "ngo",
+      "subcategory_label": "NGO 모금·사업",
+      "title": "부산컨트리클럽, 세자녀재단에 1000만 원 후원…'2년 연속' 나눔 실천 - www.gukjenews.com",
+      "summary": "부산컨트리클럽, 세자녀재단에 1000만 원 후원…'2년 연속' 나눔 실천 www.gukjenews.com",
+      "source": "www.gukjenews.com",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZaEIzbDIxRURjWllQSHZLV3ZJN3Q0Zk1HelVVblhJOE1CRk9FTzFkVmpPT2MwdTRPaWZPeTJad05MdU93SExHWDY2WDZocEt3aDRjRU1MWU9mdjMzNGVfalFTNVR4ZldTZU92cVR3?oc=5",
+      "published_at": "2026-12-23T04:00:30+00:00",
+      "keywords": [
+        "후원",
+        "나눔"
+      ],
+      "priority": 4,
+      "ai_analyzed": false,
+      "insight": "",
+      "trend_tags": [],
+      "confidence": "원문 확인 필요",
+      "source_type": "뉴스·기관자료",
+      "final_source": "원문 제공기관",
+      "verification_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZaEIzbDIxRURjWllQSHZLV3ZJN3Q0Zk1HelVVblhJOE1CRk9FTzFkVmpPT2MwdTRPaWZPeTJad05MdU93SExHWDY2WDZocEt3aDRjRU1MWU9mdjMzNGVfalFTNVR4ZldTZU92cVR3?oc=5",
+      "duplicate_count": 1
+    },
+    {
+      "id": "c03bcf8e8d9f1394dc",
+      "category": "ngo",
+      "subcategory": "ngo",
+      "subcategory_label": "NGO 모금·사업",
+      "title": "[나눔꽃] “동계올림픽서 만나”…668명 후원에 질주하는 스케이트 - 한겨레",
+      "summary": "[나눔꽃] “동계올림픽서 만나”…668명 후원에 질주하는 스케이트 한겨레",
+      "source": "한겨레",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9YcUJlNnNPRGV0dmhnd0QwTVhCRGN2Z2M1Ul9MQmtoWHNvMFp2bzhzcy1rSlNmektnbXU0VEhoeG1kQllwWkNqOVpJMUl5Y2VxUnNRRU42TzVuWEFELVllRDFyM0FpaHVEQTJLTkVDY2FMQQ?oc=5",
+      "published_at": "2026-12-23T01:46:00+00:00",
+      "keywords": [
+        "후원",
+        "나눔"
+      ],
+      "priority": 4,
+      "ai_analyzed": false,
+      "insight": "",
+      "trend_tags": [],
+      "confidence": "원문 확인 필요",
+      "source_type": "뉴스·기관자료",
+      "final_source": "원문 제공기관",
+      "verification_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9YcUJlNnNPRGV0dmhnd0QwTVhCRGN2Z2M1Ul9MQmtoWHNvMFp2bzhzcy1rSlNmektnbXU0VEhoeG1kQllwWkNqOVpJMUl5Y2VxUnNRRU42TzVuWEFELVllRDFyM0FpaHVEQTJLTkVDY2FMQQ?oc=5"
+    },
+    {
+      "id": "3b86b1adbf70ef81d2",
+      "category": "ngo",
+      "subcategory": "ngo",
+      "subcategory_label": "NGO 모금·사업",
+      "title": "[사랑in기부] 양동일 선일테크이엔지㈜ 대표이사 “직원 한 명 더 채용한다는 생각으로 나눔 실천” - 중부일보",
+      "summary": "[사랑in기부] 양동일 선일테크이엔지㈜ 대표이사 “직원 한 명 더 채용한다는 생각으로 나눔 실천” 중부일보",
+      "source": "중부일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGVmZJdFpUVTAyV2N4X3RDNngtdzZHeWhXQnpyUklhbHVQcnJ3ckhjMThGNFQ0bVlhS1BJRk4wRkhBdmg4NnBReWRTYWpZQmcxVS1xZFRjZWpyZFctNURKLThEd1BPemZrMFBUY09LNA?oc=5",
+      "published_at": "2026-12-23T01:41:00+00:00",
+      "keywords": [
+        "기부",
+        "나눔"
+      ],
+      "priority": 4,
+      "ai_analyzed": false,
+      "insight": "",
+      "trend_tags": [],
+      "confidence": "원문 확인 필요",
+      "source_type": "뉴스·기관자료",
+      "final_source": "원문 제공기관",
+      "verification_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGVmZJdFpUVTAyV2N4X3RDNngtdzZHeWhXQnpyUklhbHVQcnJ3ckhjMThGNFQ0bVlhS1BJRk4wRkhBdmg4NnBReWRTYWpZQmcxVS1xZFRjZWpyZFctNURKLThEd1BPemZrMFBUY09LNA?oc=5"
     },
     {
       "id": "ee5015727f8910d0fa",
@@ -1372,30 +1733,8 @@
       "confidence": "원문 확인 필요",
       "source_type": "뉴스·기관자료",
       "final_source": "원문 제공기관",
-      "verification_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE84cTNTay0ybEhvT19va0d4SVRYTzJFWUoxZDViU1ZRdzFzb1FPX21HdnRnTExCRnk5TFBQLWhCWDJ3Q3c2N09VYkZOTkl5X3NN?oc=5"
-    },
-    {
-      "id": "96289eb13ae20c18bc",
-      "category": "disaster",
-      "subcategory": "disaster_kr",
-      "subcategory_label": "국내 재해",
-      "title": "12.22일 충남 서천 지진 관련 중대본 보고서(12.23. 06시 기준)",
-      "summary": "pe=\"col\">작성자 등록일 조회수 5629 12.22일 충남 서천 지진 관련 중대본 보고서(12.23. 06시 기준) 상황담당관 2026.12.23. 393 <",
-      "source": "행정안전부",
-      "url": "https://www.mois.go.kr/frt/bbs/type001/commonSelectBoardArticle.do;jsessionid=WvtOBottX9fFJ1QAIcalJKE3IdiYae-Kg5egt9mb.node30?bbsId=BBSMSTR_000000000336&nttId=132013",
-      "published_at": "2026-12-23T00:00:00+00:00",
-      "keywords": [
-        "지진",
-        "중대본"
-      ],
-      "priority": 4,
-      "ai_analyzed": false,
-      "insight": "",
-      "trend_tags": [],
-      "confidence": "공식기관 자료",
-      "source_type": "국내 공식기관 직접수집",
-      "final_source": "행정안전부",
-      "verification_url": "https://www.mois.go.kr/frt/bbs/type001/commonSelectBoardArticle.do;jsessionid=WvtOBottX9fFJ1QAIcalJKE3IdiYae-Kg5egt9mb.node30?bbsId=BBSMSTR_000000000336&nttId=132013"
+      "verification_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE84cTNTay0ybEhvT19va0d4SVRYTzJFWUoxZDViU1ZRdzFzb1FPX21HdnRnTExCRnk5TFBQLWhCWDJ3Q3c2N09VYkZOTkl5X3NN?oc=5",
+      "duplicate_count": 1
     },
     {
       "id": "fe1ba7454e129a76a7",
@@ -1418,7 +1757,8 @@
       "confidence": "원문 확인 필요",
       "source_type": "뉴스·기관자료",
       "final_source": "원문 제공기관",
-      "verification_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQY0RjaE1IV1gwanpTb05yb0xSMUtzdDg3YkNpQXVSQVdULU9OcnJyT0lldUJmWEUwaDZrelBBdlhPNm5SUExkNFd6UlpwX0VMeXk4bF9PWUZlZ2wyU0ZxSGFJQnJZTGNYaGh3UU52T1BSOV9NZ3VfRlEyTUFySXNVLW16MzVmNl9SMmdtVVFn?oc=5"
+      "verification_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQY0RjaE1IV1gwanpTb05yb0xSMUtzdDg3YkNpQXVSQVdULU9OcnJyT0lldUJmWEUwaDZrelBBdlhPNm5SUExkNFd6UlpwX0VMeXk4bF9PWUZlZ2wyU0ZxSGFJQnJZTGNYaGh3UU52T1BSOV9NZ3VfRlEyTUFySXNVLW16MzVmNl9SMmdtVVFn?oc=5",
+      "duplicate_count": 1
     },
     {
       "id": "5594a7faa906741198",
@@ -1441,7 +1781,8 @@
       "confidence": "원문 확인 필요",
       "source_type": "뉴스·기관자료",
       "final_source": "원문 제공기관",
-      "verification_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvSmpUeUFXMlFsX19mZlNlMHA0OVBlbUpTZ3ZYVF9tZ0tEck9zcFBsQnNZQWQ2WF9HeTJ0THhHRDY3b0ZHaFNkTHFTTXIxekFLNkc2NTlEcUFEMWpabDRrV1pRQkFvOTNRU3c?oc=5"
+      "verification_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvSmpUeUFXMlFsX19mZlNlMHA0OVBlbUpTZ3ZYVF9tZ0tEck9zcFBsQnNZQWQ2WF9HeTJ0THhHRDY3b0ZHaFNkTHFTTXIxekFLNkc2NTlEcUFEMWpabDRrV1pRQkFvOTNRU3c?oc=5",
+      "duplicate_count": 1
     },
     {
       "id": "5838f8328286800698",
@@ -1464,7 +1805,8 @@
       "confidence": "원문 확인 필요",
       "source_type": "뉴스·기관자료",
       "final_source": "원문 제공기관",
-      "verification_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GRzc1d01NYmVYVXVQTldFNkk0c2M1aktkWFRKQjBFTzFDQlVoWEJJWU56SjQyYWFmTDg4NGlvTk9aaXU3M1ZHLVJBczdwcllYN19ZcA?oc=5"
+      "verification_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GRzc1d01NYmVYVXVQTldFNkk0c2M1aktkWFRKQjBFTzFDQlVoWEJJWU56SjQyYWFmTDg4NGlvTk9aaXU3M1ZHLVJBczdwcllYN19ZcA?oc=5",
+      "duplicate_count": 1
     },
     {
       "id": "f3e9f70d51635c9446",
@@ -1487,7 +1829,8 @@
       "confidence": "원문 확인 필요",
       "source_type": "뉴스·기관자료",
       "final_source": "원문 제공기관",
-      "verification_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUzRtX0txbVhJeXpqa2QtRFEwOTJ1NzFSVnVMazRIMmtsbE9NbWNTMVJTVlFDb28yRXUzRFdBSU5jTWVHRktvemtjeTduOWFQamVTcU1yLWV4MXpaSV9TNkNBa1VUQlhsSVNlUlhOWXR6S19hNjhJMk90ME1mdWZhZTRrS1BmN3d5Wml6MDAwRjkySGdvVWRGSw?oc=5"
+      "verification_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUzRtX0txbVhJeXpqa2QtRFEwOTJ1NzFSVnVMazRIMmtsbE9NbWNTMVJTVlFDb28yRXUzRFdBSU5jTWVHRktvemtjeTduOWFQamVTcU1yLWV4MXpaSV9TNkNBa1VUQlhsSVNlUlhOWXR6S19hNjhJMk90ME1mdWZhZTRrS1BmN3d5Wml6MDAwRjkySGdvVWRGSw?oc=5",
+      "duplicate_count": 1
     },
     {
       "id": "d3d28caa1d4d2339d3",
@@ -1510,7 +1853,8 @@
       "confidence": "원문 확인 필요",
       "source_type": "뉴스·기관자료",
       "final_source": "원문 제공기관",
-      "verification_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84amlBdzRzUi1SOHNjR1RfYjE5TGhKaFpKQ3ZHSGhoeDJuN2E3QWpUV1ozQlE3X0V1Z1dTQUlxRzRQa0JQaDd6V3pNaFVPV3cwOVFsY2NGOVZSSjRvNHFKVU5n?oc=5"
+      "verification_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84amlBdzRzUi1SOHNjR1RfYjE5TGhKaFpKQ3ZHSGhoeDJuN2E3QWpUV1ozQlE3X0V1Z1dTQUlxRzRQa0JQaDd6V3pNaFVPV3cwOVFsY2NGOVZSSjRvNHFKVU5n?oc=5",
+      "duplicate_count": 1
     },
     {
       "id": "5e5b17a7e9cd02db73",
@@ -1534,7 +1878,30 @@
       "source_type": "뉴스·기관자료",
       "final_source": "원문 제공기관",
       "verification_url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNUmM3QnMzb2twV2JEMTZqQXlwQVliRC1Dd2UtandTNXg4aHdybmwtellySnRsWHZacXg2Ujh4MnlTMmhublRxTmNwUXlySUxPRXNzSE9TQ04xeExZcXZHbngxWkNHMmJEeG52MlBDcHBoU0lLMlFUTWRGSUdFVjlPbkNvcVU4TXNxekN0WnRaLTE3VVNzSGdMUndtenhUUGxtWjNhaUoxUjFia2NweWt1MXpuaDVEWFFxUFNjZUNYUHN6X3RRWEJSVi04RHYwaURScGpYd3RlZ1BPcmlHS1FuYXJRaEVOWE1BbnNxY2lJNFo2bW9YNDE2MEtiSDkyOVpjV2tv?oc=5",
-      "duplicate_count": 2
+      "duplicate_count": 3
+    },
+    {
+      "id": "6a3ee2a3de2b33b87b",
+      "category": "ngo",
+      "subcategory": "ngo",
+      "subcategory_label": "NGO 모금·사업",
+      "title": "훌랄라, 월드비전 통해 탄자니아 ‘너에게 보낸닭’ 캠페인 1천만 원 후원 > 뉴스&공지사항 - 훌랄라치킨",
+      "summary": "훌랄라, 월드비전 통해 탄자니아 ‘너에게 보낸닭’ 캠페인 1천만 원 후원 > 뉴스&공지사항 훌랄라치킨",
+      "source": "훌랄라치킨",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Ha05ReTBPV29TeVlTYllkQ0ZOMnlPZmdLeEdaZDM3aTlQazJMOHEtd0NVdnkzNXUtWUhqYzZReHNJaE5VXzVHQXo3VTNpekZ6OEJmbDRWVjl5Y1FaZHE2MHFKVnNMc3RwZjZWT3RjNm1WZw?oc=5",
+      "published_at": "2026-12-22T03:01:23+00:00",
+      "keywords": [
+        "후원",
+        "캠페인"
+      ],
+      "priority": 4,
+      "ai_analyzed": false,
+      "insight": "",
+      "trend_tags": [],
+      "confidence": "원문 확인 필요",
+      "source_type": "뉴스·기관자료",
+      "final_source": "원문 제공기관",
+      "verification_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Ha05ReTBPV29TeVlTYllkQ0ZOMnlPZmdLeEdaZDM3aTlQazJMOHEtd0NVdnkzNXUtWUhqYzZReHNJaE5VXzVHQXo3VTNpekZ6OEJmbDRWVjl5Y1FaZHE2MHFKVnNMc3RwZjZWT3RjNm1WZw?oc=5"
     },
     {
       "id": "2746ddf6c365904de8",
@@ -1558,17 +1925,17 @@
       "source_type": "뉴스·기관자료",
       "final_source": "원문 제공기관",
       "verification_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNeEZhQ2o0RTlYNjlwbnU3RF9WMnNWeXZYenZXdl9DenlIUUxXRjM5TlRzQnFVZV82Ymt6ejFra3oxTUl4Y2M2dVg3ZW1kRzdncUh2YVJ2Z05LbHN6SXlrNFR4Q3o?oc=5",
-      "duplicate_count": 11
+      "duplicate_count": 5
     },
     {
-      "id": "982adb21acf8551ac4",
+      "id": "286fb9442906b4b3fc",
       "category": "ngo",
       "subcategory": "ngo",
       "subcategory_label": "NGO 모금·사업",
-      "title": "아가방앤컴퍼니, 취약계층 영유아에 20억 원 상당 의류·용품 기부 - 뉴스핌",
-      "summary": "아가방앤컴퍼니, 취약계층 영유아에 20억 원 상당 의류·용품 기부 뉴스핌",
-      "source": "뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5XT3c2RENwVWIwZHBVNFUzNTdmN3dXMDE5bFRfUUN4eEQ2aGVDZFdhbWVkQlJuWWQySjBKd282SzQwZjJsR3VmdnNQc2FaaFFSYWNJQVJEY3hNUVdH?oc=5",
+      "title": "아가방앤컴퍼니, 연말 맞아 취약계층 영유아에 20억 원 상당 의류·용품 기부 - 어린이동아",
+      "summary": "아가방앤컴퍼니, 연말 맞아 취약계층 영유아에 20억 원 상당 의류·용품 기부 어린이동아",
+      "source": "어린이동아",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OUGZ4VDJGdEZWSkM5eVJRWG95UHpQR0pFYWxPdmNZX09Hd3J4V3Vac180cGJyN1FDUWJ5RzBQNnBVRHFLdmY3aDVOaEpiczlKYzlNZi1LVUFXSDNkZ1hwTGZ2T1pFTXdQ?oc=5",
       "published_at": "2026-12-22T01:00:00+00:00",
       "keywords": [
         "기부",
@@ -1581,8 +1948,8 @@
       "confidence": "원문 확인 필요",
       "source_type": "뉴스·기관자료",
       "final_source": "원문 제공기관",
-      "verification_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5XT3c2RENwVWIwZHBVNFUzNTdmN3dXMDE5bFRfUUN4eEQ2aGVDZFdhbWVkQlJuWWQySjBKd282SzQwZjJsR3VmdnNQc2FaaFFSYWNJQVJEY3hNUVdH?oc=5",
-      "duplicate_count": 2
+      "verification_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OUGZ4VDJGdEZWSkM5eVJRWG95UHpQR0pFYWxPdmNZX09Hd3J4V3Vac180cGJyN1FDUWJ5RzBQNnBVRHFLdmY3aDVOaEpiczlKYzlNZi1LVUFXSDNkZ1hwTGZ2T1pFTXdQ?oc=5",
+      "duplicate_count": 4
     },
     {
       "id": "5b0d3b89b13be17b33",
@@ -1628,8 +1995,7 @@
       "confidence": "원문 확인 필요",
       "source_type": "뉴스·기관자료",
       "final_source": "원문 제공기관",
-      "verification_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE45empOSW51WWNBb0VKTW83SllnQ3Q0VnIxeEJpR1g5TUtpQWxoNWdrcVpfdjN1MFB2ZDd0c1dSR08tVEhEaHktVUhrZHhiOGZyVll2LVVBT3FNWk92bFVUctIBeEFVX3lxTE0wRFlLc19XOTRVTmZZR2Z6VUV0SDRZV2l1dERzUHB0azdwSTF4TjdJT0Zybmtaal9hLUFxckFnRUtLZFpxVE8zdzRISm9QZUFKVkJCcngza01CYTZjWDN2TmczOW5fMHhIajVuOS01bnJDQ0RXZXBvbA?oc=5",
-      "duplicate_count": 1
+      "verification_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE45empOSW51WWNBb0VKTW83SllnQ3Q0VnIxeEJpR1g5TUtpQWxoNWdrcVpfdjN1MFB2ZDd0c1dSR08tVEhEaHktVUhrZHhiOGZyVll2LVVBT3FNWk92bFVUctIBeEFVX3lxTE0wRFlLc19XOTRVTmZZR2Z6VUV0SDRZV2l1dERzUHB0azdwSTF4TjdJT0Zybmtaal9hLUFxckFnRUtLZFpxVE8zdzRISm9QZUFKVkJCcngza01CYTZjWDN2TmczOW5fMHhIajVuOS01bnJDQ0RXZXBvbA?oc=5"
     },
     {
       "id": "0aa8ecd9874c7b0b06",
@@ -1676,8 +2042,7 @@
       "confidence": "원문 확인 필요",
       "source_type": "뉴스·기관자료",
       "final_source": "원문 제공기관",
-      "verification_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RWlVhaVFXcTFiZ1J5VG9GcEgxeXVfc2hjeElRd0ZmY0xOcWxJNHViZFFJVEJrVWh1b2dWdGs3ZnJtN3FYYTJGc2pvZ3N0OWVxSjk4NXVIWlJpSlo4Tm9YR2szbGFwUlVoWHFraA?oc=5",
-      "duplicate_count": 1
+      "verification_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RWlVhaVFXcTFiZ1J5VG9GcEgxeXVfc2hjeElRd0ZmY0xOcWxJNHViZFFJVEJrVWh1b2dWdGs3ZnJtN3FYYTJGc2pvZ3N0OWVxSjk4NXVIWlJpSlo4Tm9YR2szbGFwUlVoWHFraA?oc=5"
     },
     {
       "id": "9fef14109be9089ed4",
@@ -1841,7 +2206,7 @@
       "source_type": "뉴스·기관자료",
       "final_source": "원문 제공기관",
       "verification_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8yZThPYjZDVzhRU3VERnFpLWJ4bWpjWXZDZERVWHdWTjVNbGVSeHd1UmtfbUxRQlBiN3ZOREhtSXZITVpqYmQ5ejlvLUF6VHZFekHSAVNBVV95cUxOSkdNejFiTmRNU0l2WGh6MFRscHlTYm1UOWh2UW5wU2tULS1YZkk3aHQ5NVJuVTd4WFRVbGZTRGVsZnFZc2FoamxObUF4S01ONE5Ydw?oc=5",
-      "duplicate_count": 2
+      "duplicate_count": 1
     },
     {
       "id": "aa2896d873dbb92bf4",
@@ -1910,7 +2275,30 @@
       "confidence": "원문 확인 필요",
       "source_type": "뉴스·기관자료",
       "final_source": "원문 제공기관",
-      "verification_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPR2kxdE4yS3Y0UnF0eFZQUEY4SlJWbDh2SW55cWYtcGNRdVlZQjJmbjJ4anFwcmRZLTBzVFF2ekU1bDJuUVMwbC1pOVRSUnc5OWFnYTJpWlYtNzhuZmZOUXdOSEhqZnlXTU16THpTbWJvdHptM1o1ZTFlSV9NZkNOZjFKdm1XMzTSAZsBQVVfeXFMT0gxVEFyWUhxT1BWNHV5a1hOOVdEQ0lqanNqS0lTY3VlUEZ5b180ZGJlYlRGOXZKY3ZnYkduSEdUZXZCX2ctaVRGRkszWkVBRzluRHh0SlNKdW1PMnVIZEo2UjV5WkREQURBVVk4S09KazQ5QlE1ZURFb2dMVzZLa3NUS3dLNW1MeVc1bW40NmtyMXBfMzVMbHlCOWs?oc=5",
+      "verification_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPR2kxdE4yS3Y0UnF0eFZQUEY4SlJWbDh2SW55cWYtcGNRdVlZQjJmbjJ4anFwcmRZLTBzVFF2ekU1bDJuUVMwbC1pOVRSUnc5OWFnYTJpWlYtNzhuZmZOUXdOSEhqZnlXTU16THpTbWJvdHptM1o1ZTFlSV9NZkNOZjFKdm1XMzTSAZsBQVVfeXFMT0gxVEFyWUhxT1BWNHV5a1hOOVdEQ0lqanNqS0lTY3VlUEZ5b180ZGJlYlRGOXZKY3ZnYkduSEdUZXZCX2ctaVRGRkszWkVBRzluRHh0SlNKdW1PMnVIZEo2UjV5WkREQURBVVk4S09KazQ5QlE1ZURFb2dMVzZLa3NUS3dLNW1MeVc1bW40NmtyMXBfMzVMbHlCOWs?oc=5"
+    },
+    {
+      "id": "7ae02604ac6395f953",
+      "category": "ngo",
+      "subcategory": "ngo",
+      "subcategory_label": "NGO 모금·사업",
+      "title": "후원 및 자원봉사 스토리 > 2026년 9월 22일, 2026 춘천성도교회와 함께하는 추석 아동 물품지원 진행 - 월드비전 춘천종합사회복지관",
+      "summary": "후원 및 자원봉사 스토리 > 2026년 9월 22일, 2026 춘천성도교회와 함께하는 추석 아동 물품지원 진행 월드비전 춘천종합사회복지관",
+      "source": "월드비전 춘천종합사회복지관",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9uYkIybXZXdjZMa2xJVzg0NWdNa2U0UThaeFVTS1JOS3ptR2pfTHNEY0toN29MV000M3pFb3NKakZzQUpGQWRzanVqTFdhaG8zR1NEbG5OTjRQWkFHVEdwZVNlVmdHck9MRF93VWRiMERIRnVvZUVLUnAydUNGdw?oc=5",
+      "published_at": "2026-12-20T16:19:54+00:00",
+      "keywords": [
+        "후원",
+        "봉사"
+      ],
+      "priority": 4,
+      "ai_analyzed": false,
+      "insight": "",
+      "trend_tags": [],
+      "confidence": "원문 확인 필요",
+      "source_type": "뉴스·기관자료",
+      "final_source": "원문 제공기관",
+      "verification_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9uYkIybXZXdjZMa2xJVzg0NWdNa2U0UThaeFVTS1JOS3ptR2pfTHNEY0toN29MV000M3pFb3NKakZzQUpGQWRzanVqTFdhaG8zR1NEbG5OTjRQWkFHVEdwZVNlVmdHck9MRF93VWRiMERIRnVvZUVLUnAydUNGdw?oc=5",
       "duplicate_count": 1
     },
     {
@@ -1934,8 +2322,7 @@
       "confidence": "원문 확인 필요",
       "source_type": "뉴스·기관자료",
       "final_source": "원문 제공기관",
-      "verification_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcENqMVVlMGt1RHBzcy1vSmprVFBWWDQxTGRkUXppeWV3M1RWQnNZcXBvOElCZ1BoYU83eHhERUNNSkxaS0lNYUpvSndMMW5LYjNCdEpiQlZLaU1aVlpmWHFqV01QYW5HdFI3M3hicy1lSlRCbVkyb0M2X0w0S0tMV1pLUl9WaHVmM0pXMG1Fdkp2YXdjVkd5YnlsYWREUQ?oc=5",
-      "duplicate_count": 1
+      "verification_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcENqMVVlMGt1RHBzcy1vSmprVFBWWDQxTGRkUXppeWV3M1RWQnNZcXBvOElCZ1BoYU83eHhERUNNSkxaS0lNYUpvSndMMW5LYjNCdEpiQlZLaU1aVlpmWHFqV01QYW5HdFI3M3hicy1lSlRCbVkyb0M2X0w0S0tMV1pLUl9WaHVmM0pXMG1Fdkp2YXdjVkd5YnlsYWREUQ?oc=5"
     },
     {
       "id": "b5d4b1f92e167c9d76",
@@ -2029,8 +2416,7 @@
       "confidence": "원문 확인 필요",
       "source_type": "뉴스·기관자료",
       "final_source": "원문 제공기관",
-      "verification_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeXVnSTZPWjRHdW9BcEp2aXptRXFaMnM0cnBSdk54dFFrcXBRYXNkSGdxVEl0YmZBYnpjbjJKUG83UDFRWG5YbXFRMFUtZWVYSk1URGpjbHNQYkVxcGYxc3Y1OXVyM2RBbHZtLV9NU00zSFJ4bjJfNDlNYzFlVWJlamM0U0p3UEprbHRGWdIBoAFBVV95cUxPaFlXMXNidXkxd0daUVhLX1M4Q3JQYXhCalRhY29HV2RLSFpUTkVSbF9UMHF0TjA2Y2VHY0Zta1NBcVB1U0ttV3I3M3QxVUJLbW82TWFXclFoVEtiRWRBdi0wRzNJME9IWUNjaVZxY0c0aXg2OTVTb0V3R2hWVGRleXJNWm5fSVpYZkRKMW5iT04wYkg3dGY1UEh1ZVNBVHVv?oc=5",
-      "duplicate_count": 3
+      "verification_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeXVnSTZPWjRHdW9BcEp2aXptRXFaMnM0cnBSdk54dFFrcXBRYXNkSGdxVEl0YmZBYnpjbjJKUG83UDFRWG5YbXFRMFUtZWVYSk1URGpjbHNQYkVxcGYxc3Y1OXVyM2RBbHZtLV9NU00zSFJ4bjJfNDlNYzFlVWJlamM0U0p3UEprbHRGWdIBoAFBVV95cUxPaFlXMXNidXkxd0daUVhLX1M4Q3JQYXhCalRhY29HV2RLSFpUTkVSbF9UMHF0TjA2Y2VHY0Zta1NBcVB1U0ttV3I3M3QxVUJLbW82TWFXclFoVEtiRWRBdi0wRzNJME9IWUNjaVZxY0c0aXg2OTVTb0V3R2hWVGRleXJNWm5fSVpYZkRKMW5iT04wYkg3dGY1UEh1ZVNBVHVv?oc=5"
     },
     {
       "id": "2140cb44704c897e18",
@@ -2170,7 +2556,7 @@
       "source_type": "뉴스·기관자료",
       "final_source": "원문 제공기관",
       "verification_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTHljMmRaeVJGT1B6Ym5JMFVfWFhvM3JHNVBBQUYtN3RBYUhLTTIwcm03bmstZWV0R01JZ05BQzI2OGNpTV9YdGxuUnpicTJuTVE2RlJoMTBUNGQ5MV9FcXJ2OUJzNWdnVEJyRDVXNzM2WGlhMkVxOHpHNGw2SUdYRllldFo?oc=5",
-      "duplicate_count": 3
+      "duplicate_count": 2
     },
     {
       "id": "d131c4f0d9605ed5ba",
@@ -2217,7 +2603,7 @@
       "source_type": "뉴스·기관자료",
       "final_source": "원문 제공기관",
       "verification_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsR3JWN1Q1VUZBSFBidzNBRG0tV3ZKX0VwSVVxZGRZc1JfblVVV0g2eG45N09uWkJUR2lPZlZuY0NaLU96UFVrT2R3d0licEl2RVl1QmUyX2t0eVY5RFFB?oc=5",
-      "duplicate_count": 5
+      "duplicate_count": 3
     },
     {
       "id": "9a55a8167bb786495c",
@@ -2240,8 +2626,7 @@
       "confidence": "원문 확인 필요",
       "source_type": "뉴스·기관자료",
       "final_source": "원문 제공기관",
-      "verification_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1XdkNOLU9GcFRHaU1raElLM0p0ZXY1TkZIMTJmRWs0U1IyYlRFeV9fYkkxZlBIVXhScHFocTNYRjdJRWVuNXNRQTU3OTNXUEdEbUE?oc=5",
-      "duplicate_count": 1
+      "verification_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1XdkNOLU9GcFRHaU1raElLM0p0ZXY1TkZIMTJmRWs0U1IyYlRFeV9fYkkxZlBIVXhScHFocTNYRjdJRWVuNXNRQTU3OTNXUEdEbUE?oc=5"
     },
     {
       "id": "e937ad2bd22d44aa39",
@@ -2495,8 +2880,7 @@
       "confidence": "원문 확인 필요",
       "source_type": "뉴스·기관자료",
       "final_source": "원문 제공기관",
-      "verification_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5seWp3N0hOTGxOVC1rVm5xV3lCS3dnek9CNHZVb0lGZjBtYTJMQTc1ZWtYa1Q1c2ZFckdmLTFHWmlKSlA3QllRWGZLbmFwMXVsN3pGNEZ3MXdicE1ldWFVdkRuZlEtMXpWa2xvaWtLZ0kxdjBWa1HSAWZBVV95cUxNS2ZES2FIN2NyOFNEa1RHNWNkcjJLaTdJNW40Z2U4VVlrdTk0bkJNV21RUGx1ZW53RHpzNE1uUTlYbG1lSEU5SFZCY2h6NjN6SlprN0NGc2lFUmpBZEloQUtMc3dfWGc?oc=5",
-      "duplicate_count": 1
+      "verification_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5seWp3N0hOTGxOVC1rVm5xV3lCS3dnek9CNHZVb0lGZjBtYTJMQTc1ZWtYa1Q1c2ZFckdmLTFHWmlKSlA3QllRWGZLbmFwMXVsN3pGNEZ3MXdicE1ldWFVdkRuZlEtMXpWa2xvaWtLZ0kxdjBWa1HSAWZBVV95cUxNS2ZES2FIN2NyOFNEa1RHNWNkcjJLaTdJNW40Z2U4VVlrdTk0bkJNV21RUGx1ZW53RHpzNE1uUTlYbG1lSEU5SFZCY2h6NjN6SlprN0NGc2lFUmpBZEloQUtMc3dfWGc?oc=5"
     },
     {
       "id": "ec369c4175c4ac3369",
@@ -3187,379 +3571,6 @@
       "source_type": "뉴스·기관자료",
       "final_source": "원문 제공기관",
       "verification_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sSllWUGZnVFRqaks5Y2ZLWUF5eWZMb0tQSG5rZHJnZHdaaGNGWmxRb01IbXRIUFdTTHdvUkJTcVRobF9OUXRPN243SjlOWjRJcWI3V3BMdkJGMkE?oc=5"
-    },
-    {
-      "id": "4c1adb4226133b7a23",
-      "category": "ngo",
-      "subcategory": "ngo",
-      "subcategory_label": "NGO 모금·사업",
-      "title": "명륜진사갈비 명륜당, 적십자 누적 기부 1억원…취약계층 지원 : 네이버 블로그 - Naver Blog",
-      "summary": "명륜진사갈비 명륜당, 적십자 누적 기부 1억원…취약계층 지원 : 네이버 블로그 Naver Blog",
-      "source": "Naver Blog",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUmMtZmVxcnhldzNSUjJ4dmVpN1FrREpmUDlPMEhPVUdLcWMwOG5QUUdKRjZnTHA4WU1xc3ZyNlNTTk03OEpfbTU5TVF0ZUd0UUxnWUxVRk50cGF4Sk9POUxXUElXcmx5V3hwNEJyTm9HeGM1ZjZWU2Rjb1A2NFhteEloZHg5OWZLVVpqVEF3?oc=5",
-      "published_at": "2026-12-10T08:52:01+00:00",
-      "keywords": [
-        "기부",
-        "취약계층"
-      ],
-      "priority": 4,
-      "ai_analyzed": false,
-      "insight": "",
-      "trend_tags": [],
-      "confidence": "원문 확인 필요",
-      "source_type": "뉴스·기관자료",
-      "final_source": "원문 제공기관",
-      "verification_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUmMtZmVxcnhldzNSUjJ4dmVpN1FrREpmUDlPMEhPVUdLcWMwOG5QUUdKRjZnTHA4WU1xc3ZyNlNTTk03OEpfbTU5TVF0ZUd0UUxnWUxVRk50cGF4Sk9POUxXUElXcmx5V3hwNEJyTm9HeGM1ZjZWU2Rjb1A2NFhteEloZHg5OWZLVVpqVEF3?oc=5",
-      "duplicate_count": 1
-    },
-    {
-      "id": "c7397d9fa9f61525ec",
-      "category": "ngo",
-      "subcategory": "ngo",
-      "subcategory_label": "NGO 모금·사업",
-      "title": "한국가스기술공사-하나은행, 따뜻한 겨울나기 행복나눔 기부 행사 - 중도일보",
-      "summary": "한국가스기술공사-하나은행, 따뜻한 겨울나기 행복나눔 기부 행사 중도일보",
-      "source": "중도일보",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5XZ2h1eHhMWHZFdUJ1SnZDTVo4NUJwZURQTmVYbXdETmhqSlZKVnNwRWNqSjg5Nk1xclVnTzJxbHlnLS01RmdITmJXVDJ6ZGR1VC1nM3NuWmVyeV9lblNPbTJYVQ?oc=5",
-      "published_at": "2026-12-10T07:39:11+00:00",
-      "keywords": [
-        "기부",
-        "나눔"
-      ],
-      "priority": 4,
-      "ai_analyzed": false,
-      "insight": "",
-      "trend_tags": [],
-      "confidence": "원문 확인 필요",
-      "source_type": "뉴스·기관자료",
-      "final_source": "원문 제공기관",
-      "verification_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5XZ2h1eHhMWHZFdUJ1SnZDTVo4NUJwZURQTmVYbXdETmhqSlZKVnNwRWNqSjg5Nk1xclVnTzJxbHlnLS01RmdITmJXVDJ6ZGR1VC1nM3NuWmVyeV9lblNPbTJYVQ?oc=5"
-    },
-    {
-      "id": "aac5cc4e047d84ca8b",
-      "category": "ngo",
-      "subcategory": "ngo",
-      "subcategory_label": "NGO 모금·사업",
-      "title": "카카오게임즈 '오딘', 서비스 2000일 기념 이용자와 취약계층에 기부 - 데일리한국",
-      "summary": "카카오게임즈 '오딘', 서비스 2000일 기념 이용자와 취약계층에 기부 데일리한국",
-      "source": "데일리한국",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5rV3dhQkFlOTJjS1YwZi1fT2ZuX2djd1dxQ0Z6SnFtc0o4amh3WmlBUGlmTHR2alhIcWZuOGEtZFlQVnF5RVNvalJVYmNRZUNTenpLYzZoR000S0pNOGt1TTUyTGNmbDZkMTludUVBQdIBc0FVX3lxTFBmd1FvbC1Pa2MzZF9FMFBYMl9GYWthbFBkNURFZGhJbHJVNzlmNFRiZGgxN090Q2JRajRXOE9HSi1mOVhKaW5pV3MyeUpoOXJaVUwwSGJReUdZMzdTSHhnYlVuS3FJNEZQR1VTaXZUSUVzUVE?oc=5",
-      "published_at": "2026-12-10T06:32:02+00:00",
-      "keywords": [
-        "기부",
-        "취약계층"
-      ],
-      "priority": 4,
-      "ai_analyzed": false,
-      "insight": "",
-      "trend_tags": [],
-      "confidence": "원문 확인 필요",
-      "source_type": "뉴스·기관자료",
-      "final_source": "원문 제공기관",
-      "verification_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5rV3dhQkFlOTJjS1YwZi1fT2ZuX2djd1dxQ0Z6SnFtc0o4amh3WmlBUGlmTHR2alhIcWZuOGEtZFlQVnF5RVNvalJVYmNRZUNTenpLYzZoR000S0pNOGt1TTUyTGNmbDZkMTludUVBQdIBc0FVX3lxTFBmd1FvbC1Pa2MzZF9FMFBYMl9GYWthbFBkNURFZGhJbHJVNzlmNFRiZGgxN090Q2JRajRXOE9HSi1mOVhKaW5pV3MyeUpoOXJaVUwwSGJReUdZMzdTSHhnYlVuS3FJNEZQR1VTaXZUSUVzUVE?oc=5"
-    },
-    {
-      "id": "f53853ffaf4f423366",
-      "category": "ngo",
-      "subcategory": "ngo",
-      "subcategory_label": "NGO 모금·사업",
-      "title": "트리니티항공, 임직원 ‘사랑의 빵 나눔’ 봉사활동 - 서울경제",
-      "summary": "트리니티항공, 임직원 ‘사랑의 빵 나눔’ 봉사활동 서울경제",
-      "source": "서울경제",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE55N0NCVmhYSU5kVG91UGpWa3R5V0VLUmJEWFVWc0tEa0dfWGprYUlkWkZKVUFiWmJfdUtRQXdHVi11MlpiUUJOdG5YQ2oyV29Nb3fSAVNBVV95cUxNZ0tUZG5GUHdyZXpwOE5YTm1EeGN1cHJtMVFnc25VN1RtX19FQ2lOQXNkQnJxUVFMblhyU0U2bFJWYk1pY0tURmZRTWMzb0RKSVg3VQ?oc=5",
-      "published_at": "2026-12-10T05:27:46+00:00",
-      "keywords": [
-        "나눔",
-        "봉사"
-      ],
-      "priority": 4,
-      "ai_analyzed": false,
-      "insight": "",
-      "trend_tags": [],
-      "confidence": "원문 확인 필요",
-      "source_type": "뉴스·기관자료",
-      "final_source": "원문 제공기관",
-      "verification_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE55N0NCVmhYSU5kVG91UGpWa3R5V0VLUmJEWFVWc0tEa0dfWGprYUlkWkZKVUFiWmJfdUtRQXdHVi11MlpiUUJOdG5YQ2oyV29Nb3fSAVNBVV95cUxNZ0tUZG5GUHdyZXpwOE5YTm1EeGN1cHJtMVFnc25VN1RtX19FQ2lOQXNkQnJxUVFMblhyU0U2bFJWYk1pY0tURmZRTWMzb0RKSVg3VQ?oc=5"
-    },
-    {
-      "id": "dabb355663595d493a",
-      "category": "ngo",
-      "subcategory": "ngo",
-      "subcategory_label": "NGO 모금·사업",
-      "title": "동서·동서식품, 연말 취약계층 지원에 8억 4300만원 기부 - 주간한국",
-      "summary": "동서·동서식품, 연말 취약계층 지원에 8억 4300만원 기부 주간한국",
-      "source": "주간한국",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zZDNCVXBpZFFRNWJvU2dZekN2WmNKMDNDZXFMQ2xSQ0VlN204S1ZVSXpLQl9FdmluZlBaWG1Ra1N4NS1UV0dVUDJmbEpLY3NabS02dFVoT3lOREstQU0ycE5HVFppdHZZMmpyTnFaRznSAXRBVV95cUxOUnFScXh6TVpsRUU3U0lMeW9XYURJTmtKRS13ekc5YThkN18yWWROUzlKbzlrcktCUTZiT2M0cmduLXB2NklBbDcxamxnX0wyaFA2TnpIQ2NrSjRWenlCRUt1ZVdweE1zalMwQm9qaFZpNVJxbg?oc=5",
-      "published_at": "2026-12-10T03:51:27+00:00",
-      "keywords": [
-        "기부",
-        "취약계층"
-      ],
-      "priority": 4,
-      "ai_analyzed": false,
-      "insight": "",
-      "trend_tags": [],
-      "confidence": "원문 확인 필요",
-      "source_type": "뉴스·기관자료",
-      "final_source": "원문 제공기관",
-      "verification_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zZDNCVXBpZFFRNWJvU2dZekN2WmNKMDNDZXFMQ2xSQ0VlN204S1ZVSXpLQl9FdmluZlBaWG1Ra1N4NS1UV0dVUDJmbEpLY3NabS02dFVoT3lOREstQU0ycE5HVFppdHZZMmpyTnFaRznSAXRBVV95cUxOUnFScXh6TVpsRUU3U0lMeW9XYURJTmtKRS13ekc5YThkN18yWWROUzlKbzlrcktCUTZiT2M0cmduLXB2NklBbDcxamxnX0wyaFA2TnpIQ2NrSjRWenlCRUt1ZVdweE1zalMwQm9qaFZpNVJxbg?oc=5"
-    },
-    {
-      "id": "7a12ad6f346d77931b",
-      "category": "ngo",
-      "subcategory": "ngo",
-      "subcategory_label": "NGO 모금·사업",
-      "title": "게임 즐기며 나눔 실천…카겜 ‘오딘’ 이용자 20만명 기부 동참 - 디지털데일리",
-      "summary": "게임 즐기며 나눔 실천…카겜 ‘오딘’ 이용자 20만명 기부 동참 디지털데일리",
-      "source": "디지털데일리",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5yNkJlQy1TaW5oQWtwU1JLNUtRWTRvT1JTZ3M1LWt3SGQ3MFlfUGRVS1FBbU5MMXhKSlVha3VWZG9FNFA1Sm5qMHpWZzh0b1JyRnpQVHJBdi00dHpwb1BORFNlTVQ?oc=5",
-      "published_at": "2026-12-10T02:28:51+00:00",
-      "keywords": [
-        "기부",
-        "나눔"
-      ],
-      "priority": 4,
-      "ai_analyzed": false,
-      "insight": "",
-      "trend_tags": [],
-      "confidence": "원문 확인 필요",
-      "source_type": "뉴스·기관자료",
-      "final_source": "원문 제공기관",
-      "verification_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5yNkJlQy1TaW5oQWtwU1JLNUtRWTRvT1JTZ3M1LWt3SGQ3MFlfUGRVS1FBbU5MMXhKSlVha3VWZG9FNFA1Sm5qMHpWZzh0b1JyRnpQVHJBdi00dHpwb1BORFNlTVQ?oc=5"
-    },
-    {
-      "id": "eb24be5ad1f16c3c9b",
-      "category": "ngo",
-      "subcategory": "ngo",
-      "subcategory_label": "NGO 모금·사업",
-      "title": "태성R&F ‘씀씀이 바른기업’ 참여…위기가정 등 돕기 매달 정기후원 - 국제신문",
-      "summary": "태성R&F ‘씀씀이 바른기업’ 참여…위기가정 등 돕기 매달 정기후원 국제신문",
-      "source": "국제신문",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaHROREFnMUFWeFNjNl9yZTl3MFBrdVlMNF9YSmg4RkhVVXYxX2NwWEEyLU81UUdjd2I0bThlWEk0MVVyY1I2Z2ZUVF83VnJaaEZvdVM3RkxzU1lISlN5M0diSEZWb0lKYmtWSmIwMFQybVZuR3hMYUFSMHhQZnNuMXhTanJROHNXa19Md2tB?oc=5",
-      "published_at": "2026-12-09T10:37:00+00:00",
-      "keywords": [
-        "후원",
-        "정기후원"
-      ],
-      "priority": 4,
-      "ai_analyzed": false,
-      "insight": "",
-      "trend_tags": [],
-      "confidence": "원문 확인 필요",
-      "source_type": "뉴스·기관자료",
-      "final_source": "원문 제공기관",
-      "verification_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaHROREFnMUFWeFNjNl9yZTl3MFBrdVlMNF9YSmg4RkhVVXYxX2NwWEEyLU81UUdjd2I0bThlWEk0MVVyY1I2Z2ZUVF83VnJaaEZvdVM3RkxzU1lISlN5M0diSEZWb0lKYmtWSmIwMFQybVZuR3hMYUFSMHhQZnNuMXhTanJROHNXa19Md2tB?oc=5"
-    },
-    {
-      "id": "4189d59ae3dcadbaec",
-      "category": "ngo",
-      "subcategory": "ngo",
-      "subcategory_label": "NGO 모금·사업",
-      "title": "\"단독 콘서트 계획 중\"…장한별, 바쁜 스케줄 속 기부 캠페인 - 톱스타뉴스",
-      "summary": "\"단독 콘서트 계획 중\"…장한별, 바쁜 스케줄 속 기부 캠페인 톱스타뉴스",
-      "source": "톱스타뉴스",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5qVWFaTWN0MGNWX0NLMVpwNmpiSHFncjRtRDVjUDVuSVBMUmVtZElIZnJzd3BBb2xMaDZpLTdlOGFNc1d4SXNZZEY3M1F1N0M1MDVkS1hEODQ3QXJHVlp6UVNtRnVWYll0TUpIU2FhandHZw?oc=5",
-      "published_at": "2026-12-09T08:10:57+00:00",
-      "keywords": [
-        "기부",
-        "캠페인"
-      ],
-      "priority": 4,
-      "ai_analyzed": false,
-      "insight": "",
-      "trend_tags": [],
-      "confidence": "원문 확인 필요",
-      "source_type": "뉴스·기관자료",
-      "final_source": "원문 제공기관",
-      "verification_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5qVWFaTWN0MGNWX0NLMVpwNmpiSHFncjRtRDVjUDVuSVBMUmVtZElIZnJzd3BBb2xMaDZpLTdlOGFNc1d4SXNZZEY3M1F1N0M1MDVkS1hEODQ3QXJHVlp6UVNtRnVWYll0TUpIU2FhandHZw?oc=5"
-    },
-    {
-      "id": "4454cd10bb17e9b4ed",
-      "category": "ngo",
-      "subcategory": "ngo",
-      "subcategory_label": "NGO 모금·사업",
-      "title": "도시락에 선물까지…배민, ‘배민방학도시락’ 모금 캠페인 진행 - 아시아투데이",
-      "summary": "도시락에 선물까지…배민, ‘배민방학도시락’ 모금 캠페인 진행 아시아투데이",
-      "source": "아시아투데이",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9VUk1JaUs0UUZvMXNaSUYxLVhzOXJhZXFlVWxqbTY0RkI1aGdTREV4RkpqNTZISFZyNl9PRVd6WkZtMlIwUFNjOE1ZeGszTjJiUXBURHZERFNwVC1kRGNTdk1QdlQ2aWlzeUt2YUxn?oc=5",
-      "published_at": "2026-12-09T07:23:00+00:00",
-      "keywords": [
-        "모금",
-        "캠페인"
-      ],
-      "priority": 4,
-      "ai_analyzed": false,
-      "insight": "",
-      "trend_tags": [],
-      "confidence": "원문 확인 필요",
-      "source_type": "뉴스·기관자료",
-      "final_source": "원문 제공기관",
-      "verification_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9VUk1JaUs0UUZvMXNaSUYxLVhzOXJhZXFlVWxqbTY0RkI1aGdTREV4RkpqNTZISFZyNl9PRVd6WkZtMlIwUFNjOE1ZeGszTjJiUXBURHZERFNwVC1kRGNTdk1QdlQ2aWlzeUt2YUxn?oc=5"
-    },
-    {
-      "id": "422ce1ebdcc25024fc",
-      "category": "ngo",
-      "subcategory": "ngo",
-      "subcategory_label": "NGO 모금·사업",
-      "title": "현대차 노사, 울산 취약계층 아동 돕기 '파란산타' 성금 모금 - 뉴스1",
-      "summary": "현대차 노사, 울산 취약계층 아동 돕기 '파란산타' 성금 모금 뉴스1",
-      "source": "뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5mLXFGUDJxX04tZGZ4dHphMzQtTlRMM1g5WVRtZXZ2Q25oeUJPbW9KVjBBZ2hzaHdwZ1NCa19QRzNfY08zMkVlM29vcE5Db3A4T3c?oc=5",
-      "published_at": "2026-12-09T06:01:43+00:00",
-      "keywords": [
-        "모금",
-        "취약계층"
-      ],
-      "priority": 4,
-      "ai_analyzed": false,
-      "insight": "",
-      "trend_tags": [],
-      "confidence": "원문 확인 필요",
-      "source_type": "뉴스·기관자료",
-      "final_source": "원문 제공기관",
-      "verification_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5mLXFGUDJxX04tZGZ4dHphMzQtTlRMM1g5WVRtZXZ2Q25oeUJPbW9KVjBBZ2hzaHdwZ1NCa19QRzNfY08zMkVlM29vcE5Db3A4T3c?oc=5"
-    },
-    {
-      "id": "9f9b57ebca6bc75637",
-      "category": "ngo",
-      "subcategory": "ngo",
-      "subcategory_label": "NGO 모금·사업",
-      "title": "[나눔] 루아베이커리, '2026 그린하트바자' 후원 外 - 싱글리스트",
-      "summary": "[나눔] 루아베이커리, '2026 그린하트바자' 후원 外 싱글리스트",
-      "source": "싱글리스트",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kMXBYX2dVSDVkOXFObDdqVkY0bDB1d05id184MzlHWVJLMElWRU1VQVMwakxHSXNqUHltUDc1UVZITlFCQzkySFE0UU1XeXBQOWpSS005ZU94Rm8xTmJQN1VKQ2R2dw?oc=5",
-      "published_at": "2026-12-09T02:42:00+00:00",
-      "keywords": [
-        "후원",
-        "나눔"
-      ],
-      "priority": 4,
-      "ai_analyzed": false,
-      "insight": "",
-      "trend_tags": [],
-      "confidence": "원문 확인 필요",
-      "source_type": "뉴스·기관자료",
-      "final_source": "원문 제공기관",
-      "verification_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kMXBYX2dVSDVkOXFObDdqVkY0bDB1d05id184MzlHWVJLMElWRU1VQVMwakxHSXNqUHltUDc1UVZITlFCQzkySFE0UU1XeXBQOWpSS005ZU94Rm8xTmJQN1VKQ2R2dw?oc=5"
-    },
-    {
-      "id": "20bbd977adb1f26d2f",
-      "category": "ngo",
-      "subcategory": "ngo",
-      "subcategory_label": "NGO 모금·사업",
-      "title": "배민, '배민방학도시락' 겨울 모금 캠페인 진행 - 데일리안",
-      "summary": "배민, '배민방학도시락' 겨울 모금 캠페인 진행 데일리안",
-      "source": "데일리안",
-      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPUjZrd2xfS0J2emhxYUxBZVRmc1BHSngxdEkzMGpRRDlocnVoMzhPVkhSTmU4NWx6bjIySTN2aHNJUTNJcjRTbXMyeG5OVE1ja1BFeHFrSFlGaHJqc296YUJhOF9sOVdaVzJkSGZCd2VjU25ZNkw1djhCWXFpTWNrczRUZTZzblh0RTdtVTI1a0sxbVlwdnE4eDVCMHFLX29TME80UTM4OXJtX2JpaGU2My1uS2djem8ybGFDaDBLYzN4VHlYeEwxNlRoYnRMWjF0YVlCVlM3WV9zSnJQaU5oUTFOak5PY2tVQkEtQzFwb1l1cmJEc1RJX1h5MlBOSnR0Zm1XbThEeGdtOUlFZjc0V2pFQkVCMWo4Q2VnZUlKUFB2SWM?oc=5",
-      "published_at": "2026-12-09T01:45:00+00:00",
-      "keywords": [
-        "모금",
-        "캠페인"
-      ],
-      "priority": 4,
-      "ai_analyzed": false,
-      "insight": "",
-      "trend_tags": [],
-      "confidence": "원문 확인 필요",
-      "source_type": "뉴스·기관자료",
-      "final_source": "원문 제공기관",
-      "verification_url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPUjZrd2xfS0J2emhxYUxBZVRmc1BHSngxdEkzMGpRRDlocnVoMzhPVkhSTmU4NWx6bjIySTN2aHNJUTNJcjRTbXMyeG5OVE1ja1BFeHFrSFlGaHJqc296YUJhOF9sOVdaVzJkSGZCd2VjU25ZNkw1djhCWXFpTWNrczRUZTZzblh0RTdtVTI1a0sxbVlwdnE4eDVCMHFLX29TME80UTM4OXJtX2JpaGU2My1uS2djem8ybGFDaDBLYzN4VHlYeEwxNlRoYnRMWjF0YVlCVlM3WV9zSnJQaU5oUTFOak5PY2tVQkEtQzFwb1l1cmJEc1RJX1h5MlBOSnR0Zm1XbThEeGdtOUlFZjc0V2pFQkVCMWo4Q2VnZUlKUFB2SWM?oc=5"
-    },
-    {
-      "id": "2c0e65b484f674baf8",
-      "category": "ngo",
-      "subcategory": "ngo",
-      "subcategory_label": "NGO 모금·사업",
-      "title": "배달의민족 겨울방학 도시락 모금 캠페인 진행, 전국 아동 500명에 1만6천 끼 제공 - 비즈니스포스트",
-      "summary": "배달의민족 겨울방학 도시락 모금 캠페인 진행, 전국 아동 500명에 1만6천 끼 제공 비즈니스포스트",
-      "source": "비즈니스포스트",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBGRW1CbTdma0FwUEpsWEpjald5aWw4Zlo4MXhPV2ZjWVIyOFo0ZkdhRktLUVJRNjNsWE5EU0JqeUY1UmMzVl9CbnhBQ2g3R2s3a09rcllBd0NpMmxEb2dmVm84eW9KVXQ0enBaelBHZUZSbEk?oc=5",
-      "published_at": "2026-12-09T01:25:49+00:00",
-      "keywords": [
-        "모금",
-        "캠페인"
-      ],
-      "priority": 4,
-      "ai_analyzed": false,
-      "insight": "",
-      "trend_tags": [],
-      "confidence": "원문 확인 필요",
-      "source_type": "뉴스·기관자료",
-      "final_source": "원문 제공기관",
-      "verification_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBGRW1CbTdma0FwUEpsWEpjald5aWw4Zlo4MXhPV2ZjWVIyOFo0ZkdhRktLUVJRNjNsWE5EU0JqeUY1UmMzVl9CbnhBQ2g3R2s3a09rcllBd0NpMmxEb2dmVm84eW9KVXQ0enBaelBHZUZSbEk?oc=5"
-    },
-    {
-      "id": "8c86e4b33a5c882f6a",
-      "category": "ngo",
-      "subcategory": "ngo",
-      "subcategory_label": "NGO 모금·사업",
-      "title": "[게시판] 배달의민족, '배민방학도시락' 겨울 모금 캠페인 - 연합뉴스",
-      "summary": "[게시판] 배달의민족, '배민방학도시락' 겨울 모금 캠페인 연합뉴스",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52Y3VFalBPYUtLV2llbTlJd2lxREhxY29WLTB4LUFtNjhzVzhNaGJDS3BGSFpBMXJuVDZLT21DTzk5S2VXRjgyRS0tMklXUGxCRlU1SGJuQjJ3a0XSAWBBVV95cUxOOVVmZlEyNWp3S0NLS09LZ29jV0ZqNXpIRWxScU5KVDhYdGE0MURHTDBuNlN2aXdjV0NlUmdUY0ZwekxpY2pPOXRIYkl3Q2JmVUhaNnpKUlF1QzNabkk0Q0E?oc=5",
-      "published_at": "2026-12-09T01:06:03+00:00",
-      "keywords": [
-        "모금",
-        "캠페인"
-      ],
-      "priority": 4,
-      "ai_analyzed": false,
-      "insight": "",
-      "trend_tags": [],
-      "confidence": "원문 확인 필요",
-      "source_type": "뉴스·기관자료",
-      "final_source": "원문 제공기관",
-      "verification_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52Y3VFalBPYUtLV2llbTlJd2lxREhxY29WLTB4LUFtNjhzVzhNaGJDS3BGSFpBMXJuVDZLT21DTzk5S2VXRjgyRS0tMklXUGxCRlU1SGJuQjJ3a0XSAWBBVV95cUxOOVVmZlEyNWp3S0NLS09LZ29jV0ZqNXpIRWxScU5KVDhYdGE0MURHTDBuNlN2aXdjV0NlUmdUY0ZwekxpY2pPOXRIYkl3Q2JmVUhaNnpKUlF1QzNabkk0Q0E?oc=5"
-    },
-    {
-      "id": "a8ab252735c3744d5c",
-      "category": "ngo",
-      "subcategory": "ngo",
-      "subcategory_label": "NGO 모금·사업",
-      "title": "제일약품, 계열사 임직원과 '사랑나눔 헌혈캠페인' 실시 - 뉴스핌",
-      "summary": "제일약품, 계열사 임직원과 '사랑나눔 헌혈캠페인' 실시 뉴스핌",
-      "source": "뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFOGEwZmxZYnhtMEQ5MXdUaDdUVFdNN1lqQUV3WGhOVEpwVmtXUUlVUDNiZHp4UzlkOXM1Y0dzUWh4V3VEYWd6RjNNdWdxLVJSNU95aUtiZFR1Qllf?oc=5",
-      "published_at": "2026-12-08T23:52:00+00:00",
-      "keywords": [
-        "나눔",
-        "캠페인"
-      ],
-      "priority": 4,
-      "ai_analyzed": false,
-      "insight": "",
-      "trend_tags": [],
-      "confidence": "원문 확인 필요",
-      "source_type": "뉴스·기관자료",
-      "final_source": "원문 제공기관",
-      "verification_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFOGEwZmxZYnhtMEQ5MXdUaDdUVFdNN1lqQUV3WGhOVEpwVmtXUUlVUDNiZHp4UzlkOXM1Y0dzUWh4V3VEYWd6RjNNdWdxLVJSNU95aUtiZFR1Qllf?oc=5"
-    },
-    {
-      "id": "109392a0a7902f4efd",
-      "category": "ngo",
-      "subcategory": "ngo",
-      "subcategory_label": "NGO 모금·사업",
-      "title": "HD현대1%나눔재단·대한상의, 아동복지시설 환경개선…정기선·최태원 참석 - 이데일리",
-      "summary": "기업 재단과 주요 인사 참석으로 아동복지시설 개선을 추진한 소식.",
-      "source": "이데일리",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaTBQWkZZYTAta0MyeGY5OFU1ZTJ3ZHRqeGg0YjdqSjhodHZoWkJLNHZlRTNETEk5cHpfUklwOFlwQlJlSS1lYWtsb01DUTRzVjNtNVNVMF9EVHFTeVBGOFBObW92eEJOTmJyREF4WDNaR1BXZ1ZrbXJydHpaR1BWRA?oc=5",
-      "published_at": "2026-12-08T23:24:37+00:00",
-      "keywords": [
-        "나눔"
-      ],
-      "priority": 4,
-      "ai_analyzed": true,
-      "insight": "공익법인·사회공헌 실무 시사점: 재단-기업-공공 협력체계의 효과성과 지속가능성 점검 필요.",
-      "trend_tags": [
-        "재단·기업협력",
-        "아동복지",
-        "환경개선"
-      ],
-      "confidence": "높음",
-      "source_type": "뉴스·기관자료",
-      "final_source": "원문 제공기관",
-      "verification_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaTBQWkZZYTAta0MyeGY5OFU1ZTJ3ZHRqeGg0YjdqSjhodHZoWkJLNHZlRTNETEk5cHpfUklwOFlwQlJlSS1lYWtsb01DUTRzVjNtNVNVMF9EVHFTeVBGOFBObW92eEJOTmJyREF4WDNaR1BXZ1ZrbXJydHpaR1BWRA?oc=5",
-      "ai_input_hash": "ff369eb0f2e10a46"
     },
     {
       "id": "3d49822757e2d21a9c",
